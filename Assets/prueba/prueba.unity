@@ -119,6 +119,90 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &19269217 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5579372945818376166, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+  m_PrefabInstance: {fileID: 1063201509}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &19269221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 19269217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dce0e95a130075e4caad71fd10b7fdda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RoadChange
+  worldManager: {fileID: 841055933}
+  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
+  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
+  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+--- !u!1 &55640084 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6168514573101748763, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+  m_PrefabInstance: {fileID: 1063201509}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &55640088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 55640084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dce0e95a130075e4caad71fd10b7fdda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RoadChange
+  worldManager: {fileID: 841055933}
+  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
+  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
+  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+--- !u!1 &307668362 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3205124888396517180, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+  m_PrefabInstance: {fileID: 1063201509}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &307668366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 307668362}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dce0e95a130075e4caad71fd10b7fdda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RoadChange
+  worldManager: {fileID: 841055933}
+  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
+  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
+  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+--- !u!1 &530747476 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -2339762284822554294, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+  m_PrefabInstance: {fileID: 1063201509}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &530747480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 530747476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dce0e95a130075e4caad71fd10b7fdda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RoadChange
+  worldManager: {fileID: 841055933}
+  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
+  texturaUtopica: {fileID: 2800000, guid: 699edd9ab3dae554d96c8604cf79a2e6, type: 3}
+  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
 --- !u!1 &748112738
 GameObject:
   m_ObjectHideFlags: 0
@@ -130,6 +214,7 @@ GameObject:
   - component: {fileID: 748112741}
   - component: {fileID: 748112740}
   - component: {fileID: 748112739}
+  - component: {fileID: 748112742}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -177,7 +262,7 @@ Camera:
     width: 1
     height: 1
   near clip plane: 0.3
-  far clip plane: 1000
+  far clip plane: 12051.6
   field of view: 60
   orthographic: 0
   orthographic size: 5
@@ -204,8 +289,98 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 748112738}
   serializedVersion: 2
+  m_LocalRotation: {x: -0.37460646, y: 0, z: 0, w: -0.9271839}
+  m_LocalPosition: {x: 108062, y: 5423, z: 8307}
+  m_LocalScale: {x: 3.3151, y: 3.3151, z: 3.3151}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 404, y: 0, z: 0}
+--- !u!114 &748112742
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 748112738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!1 &841055932
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 841055934}
+  - component: {fileID: 841055933}
+  m_Layer: 0
+  m_Name: WorldManager (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &841055933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841055932}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd51de2c46060df438a376bc2d448846, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldManager
+  controler: -5
+  estadoActual: 0
+--- !u!4 &841055934
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841055932}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalPosition: {x: 101910.82, y: 0.0012, z: 16598.61}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -263,6 +438,22 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 776e51b3b4b18dc40a611479dca58de9, type: 2}
+    - target: {fileID: -3840548235406406184, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c57be20aff9eb5e4689160ad3b46ead0, type: 2}
+    - target: {fileID: -1669384516043246718, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c57be20aff9eb5e4689160ad3b46ead0, type: 2}
+    - target: {fileID: -367320313876408023, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c57be20aff9eb5e4689160ad3b46ead0, type: 2}
+    - target: {fileID: 535759298651518432, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c57be20aff9eb5e4689160ad3b46ead0, type: 2}
     - target: {fileID: 919132149155446097, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
       propertyPath: m_Name
       value: CHAMONIX 1
@@ -270,7 +461,22 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5579372945818376166, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 19269221}
+    - targetCorrespondingSourceObject: {fileID: 3205124888396517180, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 307668366}
+    - targetCorrespondingSourceObject: {fileID: 6168514573101748763, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 55640088}
+    - targetCorrespondingSourceObject: {fileID: 2082855759688989516, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1710205869}
+    - targetCorrespondingSourceObject: {fileID: -2339762284822554294, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 530747480}
   m_SourcePrefab: {fileID: 100100000, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
 --- !u!1 &1627073782
 GameObject:
@@ -399,6 +605,27 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1 &1710205865 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2082855759688989516, guid: 1456e7fd466f91e4bb8fadf788bd63a2, type: 3}
+  m_PrefabInstance: {fileID: 1063201509}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1710205869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1710205865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dce0e95a130075e4caad71fd10b7fdda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RoadChange
+  worldManager: {fileID: 841055933}
+  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
+  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
+  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -406,3 +633,4 @@ SceneRoots:
   - {fileID: 748112741}
   - {fileID: 1627073784}
   - {fileID: 1063201509}
+  - {fileID: 841055934}
