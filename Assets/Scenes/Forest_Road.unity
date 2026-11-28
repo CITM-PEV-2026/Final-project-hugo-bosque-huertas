@@ -2429,9 +2429,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   velocidad: 5
+  velocidadCorrer: 9
   gravedad: -9.81
-  fuerzaSalto: 2
+  fuerzaSalto: 1
   camara: {fileID: 884977804}
+  asientoCoche: {fileID: 0}
 --- !u!143 &690449072
 CharacterController:
   m_ObjectHideFlags: 0
@@ -3599,7 +3601,7 @@ Transform:
   m_GameObject: {fileID: 884977801}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 71.2, y: 49, z: 120}
+  m_LocalPosition: {x: 75.9, y: 13, z: 123.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3663,7 +3665,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ThirdPersonCamera
   target: {fileID: 2057899384}
   look: {fileID: -5630151704836100654, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  distance: 20
+  distance: 10
   sensitivity: 0.1
   minY: -30
   maxY: 70
@@ -6634,7 +6636,7 @@ Transform:
   m_GameObject: {fileID: 2057899383}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.834, z: 0}
+  m_LocalPosition: {x: 0, y: 0.5, z: 0}
   m_LocalScale: {x: 0.56514454, y: 0.56514454, z: 0.56514454}
   m_ConstrainProportionsScale: 0
   m_Children: []
