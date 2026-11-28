@@ -9,6 +9,8 @@ public class PlayerMovement : MonoBehaviour
 
     public float velocidad = 5f;
     public float gravedad = -9.81f;
+    public float fuerzaSalto = 2f;
+
     public Transform camara;
 
     private float velocidadVertical;
@@ -26,6 +28,8 @@ public class PlayerMovement : MonoBehaviour
 
         inputActions.Movement.Move.performed += OnMove;
         inputActions.Movement.Move.canceled += OnMove;
+
+        inputActions.Movement.Jump.performed += OnJump;
     }
 
     void OnDisable()
@@ -33,12 +37,22 @@ public class PlayerMovement : MonoBehaviour
         inputActions.Movement.Move.performed -= OnMove;
         inputActions.Movement.Move.canceled -= OnMove;
 
+        inputActions.Movement.Jump.performed -= OnJump;
+
         inputActions.Movement.Disable();
     }
 
     void OnMove(InputAction.CallbackContext context)
     {
         movimiento = context.ReadValue<Vector2>();
+    }
+
+    void OnJump(InputAction.CallbackContext context)
+    {
+        if (controller.isGrounded)
+        {
+            velocidadVertical = Mathf.Sqrt(fuerzaSalto * -2f * gravedad);
+        }
     }
 
     void Update()
@@ -55,7 +69,6 @@ public class PlayerMovement : MonoBehaviour
         Vector3 direccion = adelante * movimiento.y + derecha * movimiento.x;
 
         controller.Move(direccion.normalized * velocidad * Time.deltaTime);
-
 
         if (controller.isGrounded && velocidadVertical < 0)
         {
