@@ -79,6 +79,7 @@ public class PlayerMovement : MonoBehaviour
         if (controller.isGrounded && !enElCoche)
         {
             velocidadVertical = Mathf.Sqrt(fuerzaSalto * -2f * gravedad);
+            animator.SetTrigger("jump");
         }
     }
 
