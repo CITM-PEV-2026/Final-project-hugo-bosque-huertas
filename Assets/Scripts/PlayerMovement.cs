@@ -88,10 +88,16 @@ public class PlayerMovement : MonoBehaviour
         pulsaCorrer = context.ReadValueAsButton();
     }
 
+    internal bool CanHelpDeer => !enElCoche && !cercaDelCoche;
+
     void OnInteract(InputAction.CallbackContext context)
     {
-        if (!enElCoche && cercaDelCoche) EntrarAlCoche();
-        else if (enElCoche) SalirDelCoche();
+        if (enElCoche)
+            SalirDelCoche();
+        else if (cercaDelCoche)
+            EntrarAlCoche();
+        else
+            DeerBehaviour.TryHelpClosest(transform);
     }
 
     void Update()
