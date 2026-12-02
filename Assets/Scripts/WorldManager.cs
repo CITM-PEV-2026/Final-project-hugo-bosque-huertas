@@ -1,11 +1,8 @@
-
-using UnityEngine;
 using System;
+using UnityEngine;
 
 public class WorldManager : MonoBehaviour
 {
-    public int controler;
-
     public enum WorldState
     {
         Normal,
@@ -14,40 +11,48 @@ public class WorldManager : MonoBehaviour
         Ninguno
     }
 
-    public WorldState estadoActual;
+    [SerializeField, Range(0f, 100f)] private float initialScore = 50f;
+    [SerializeField] private bool reactToScoreChanges;
 
+    public float CurrentScore { get; private set; }
+    public WorldState estadoActual { get; private set; }
+
+    public event Action<float> OnWorldStateChanged;
     public event Action<WorldState> OnWorldChanged;
 
-    void Awake()
+    private void Awake()
     {
-        estadoActual = ObtenerEstado();
+        CurrentScore = Mathf.Clamp(initialScore, 0f, 100f);
+        estadoActual = GetWorldState(CurrentScore);
     }
 
-    void Update()
+    public void ApplyModifier(float modifier)
     {
-        WorldState nuevoEstado = ObtenerEstado();
+        if (float.IsNaN(modifier) || float.IsInfinity(modifier))
+            return;
 
-        if (nuevoEstado != estadoActual)
-        {
-            estadoActual = nuevoEstado;
+        float previousScore = CurrentScore;
+        CurrentScore = Mathf.Clamp(previousScore + modifier, 0f, 100f);
+        if (CurrentScore == previousScore)
+            return;
 
+        WorldState previousState = estadoActual;
+        estadoActual = GetWorldState(CurrentScore);
+
+        Debug.Log($"Puntuación del mundo: {previousScore:0.##} → {CurrentScore:0.##}", this);
+        OnWorldStateChanged?.Invoke(CurrentScore);
+
+        if (reactToScoreChanges && estadoActual != previousState)
             OnWorldChanged?.Invoke(estadoActual);
-
-            Debug.Log("El mundo ha cambiado a: " + estadoActual);
-        }
     }
 
-    WorldState ObtenerEstado()
+    private static WorldState GetWorldState(float score)
     {
-        if (controler >= 0 && controler <= 10)
-            return WorldState.Normal;
-
-        if (controler >= 11 && controler <= 20)
+        if (score <= 30f)
+            return WorldState.Distopico;
+        if (score >= 75f)
             return WorldState.Utopico;
 
-        if (controler >= -10 && controler <= -1)
-            return WorldState.Distopico;
-
-        return WorldState.Ninguno;
+        return WorldState.Normal;
     }
 }
