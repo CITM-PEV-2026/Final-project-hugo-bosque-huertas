@@ -7,7 +7,7 @@ TerrainLayer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Forest Ground 2
-  m_DiffuseTexture: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  m_DiffuseTexture: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
   m_NormalMapTexture: {fileID: 0}
   m_MaskMapTexture: {fileID: 0}
   m_TileSize: {x: 10, y: 10}
