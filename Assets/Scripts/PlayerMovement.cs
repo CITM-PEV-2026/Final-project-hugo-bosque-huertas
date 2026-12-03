@@ -77,7 +77,7 @@ public class PlayerMovement : MonoBehaviour
         pulsaCorrer = context.ReadValueAsButton();
     }
 
-    internal bool CanHelpDeer => gameObject.activeInHierarchy;
+    inter nal bool CanHelpDeer => gameObject.activeInHierarchy;
 
     void OnInteract(InputAction.CallbackContext context)
     {
