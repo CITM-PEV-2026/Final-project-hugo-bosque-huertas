@@ -4,26 +4,27 @@ using UnityEngine.InputSystem;
 public class CarInteraction : MonoBehaviour
 {
     [Header("Referències")]
-    public GameObject playerObject; //player a fer desapareixer
+    public GameObject playerObject;
     public MonoBehaviour carController;
     public ThirdPersonCamera thirdPersonCam;
-    public Transform playerCameraTarget;
     public Transform carCameraTarget;
-    public Transform exitPoint; //empty de sortida del cotxe
+    public Transform exitPoint;
+    public Transform alternateExitPoint;
 
     [Header("Configuració Càmera")]
-    public float playerCamDistance = 2.5f;
     public float carCamDistance = 6f;
 
     [Header("UI Prompt")]
     public Vector3 promptOffset = new Vector3(0, 2, 0);
-    public InputActionReference interactAction; //referència a l'acció d'interacció
 
     private bool playerInRange = false;
     private bool isDriving = false;
     private GUIStyle promptStyle;
 
     private Player inputActions;
+    private Transform previousCameraTarget;
+    private float previousCameraDistance;
+    private bool cameraSwitched;
 
     private void Awake()
     {
@@ -33,28 +34,35 @@ public class CarInteraction : MonoBehaviour
     private void Start()
     {
         if (carController != null)
-        {
-            carController.enabled = false; //desactiva el controlador del cotxe al començar
-        }
+            carController.enabled = false;
     }
 
     private void OnEnable()
     {
-        inputActions.Movement.Enable();
-        inputActions.Movement.Interact.performed += OnInteract;
-        inputActions.Driving.ExitCar.performed += OnInteract;
+        // Uso la misma acción al subir y al bajar, así cada pulsación de E se procesa una vez.
+        var interact = inputActions.Movement.Interact;
+        interact.performed += OnInteract;
+        interact.Enable();
     }
 
-    private void Disable()
+    private void OnDisable()
     {
-        inputActions.Movement.Interact.performed -= OnInteract;
-        inputActions.Driving.ExitCar.performed -= OnInteract;
-        inputActions.Movement.Disable();
-        inputActions.Driving.Disable();
+        var interact = inputActions.Movement.Interact;
+        interact.performed -= OnInteract;
+        interact.Disable();
+        playerInRange = false;
+
+        if (isDriving)
+            RestorePlayer();
+    }
+
+    private void OnDestroy()
+    {
+        inputActions?.Dispose();
     }
 
     private void OnInteract(InputAction.CallbackContext context)
-    { 
+    {
         if (!isDriving && playerInRange)
         {
             EnterCar();
@@ -67,50 +75,101 @@ public class CarInteraction : MonoBehaviour
 
     private void EnterCar()
     {
+        if (playerObject == null || carController == null)
+            return;
+
         isDriving = true;
-        playerInRange = false;  
+        playerInRange = false;
 
-        if (playerObject != null)
+        if (thirdPersonCam != null && carCameraTarget != null)
         {
-            playerObject.SetActive(false); //desactiva el jugador
-        }
-
-        if (carController != null)
-        {
-            carController.enabled = true; //activa el controlador del cotxe
-        }
-
-        if (thirdPersonCam !=null && carCameraTarget != null)
-        {
+            // Guardo los valores que tenía la cámara a pie para devolverla exactamente a ese modo.
+            previousCameraTarget = thirdPersonCam.target;
+            previousCameraDistance = thirdPersonCam.distance;
+            cameraSwitched = true;
             thirdPersonCam.target = carCameraTarget;
             thirdPersonCam.distance = carCamDistance;
         }
+
+        playerObject.SetActive(false);
+        carController.enabled = true;
     }
 
     private void ExitCar()
     {
-        isDriving = false;
-        if (playerObject != null)
+        if (playerObject != null && exitPoint != null)
         {
-            if (exitPoint != null)
+            Transform firstExit = exitPoint;
+            Transform secondExit = alternateExitPoint;
+            // Pruebo primero el lado que ve la cámara. Si está ocupado, pruebo la otra puerta.
+            if (secondExit != null && thirdPersonCam != null)
             {
-                playerObject.transform.position = exitPoint.position; //col·loca el jugador a l'empty de sortida
-                playerObject.transform.rotation = Quaternion.Euler(0, transform.eulerAngles.y, 0); //manté la rotació del cotxe
+                Vector3 cameraPosition = thirdPersonCam.transform.position;
+                if ((secondExit.position - cameraPosition).sqrMagnitude <
+                    (firstExit.position - cameraPosition).sqrMagnitude)
+                    (firstExit, secondExit) = (secondExit, firstExit);
             }
-            playerObject.SetActive(true);
+
+            Quaternion facing = Quaternion.Euler(0f, transform.eulerAngles.y, 0f);
+            if (!TryGetExitPosition(firstExit, facing, out Vector3 position) &&
+                !TryGetExitPosition(secondExit, facing, out position))
+                return;
+
+            playerObject.transform.SetPositionAndRotation(position, facing);
         }
-        if (carController != null)
-        {
-            carController.enabled = false; //desactiva el controlador del cotxe
-        }
-        if (thirdPersonCam != null && playerCameraTarget != null)
-        {
-            thirdPersonCam.target = playerCameraTarget;
-            thirdPersonCam.distance = playerCamDistance;
-        }
+
+        RestorePlayer();
     }
 
-    private void OnTriggerEnter(Collider other) //detecta si el jugador entra a l'àrea d'interacció
+    private bool TryGetExitPosition(Transform point, Quaternion facing, out Vector3 position)
+    {
+        position = default;
+        if (point == null)
+            return false;
+
+        position = point.position;
+        if (!playerObject.TryGetComponent(out CharacterController character))
+            return true;
+
+        // Busco suelo debajo de la puerta y calculo la posición con la cápsula real del jugador.
+        Vector3 scale = playerObject.transform.lossyScale;
+        Vector3 centerOffset = facing * Vector3.Scale(character.center, scale);
+        float radius = character.radius * Mathf.Max(Mathf.Abs(scale.x), Mathf.Abs(scale.z));
+        float halfHeight = Mathf.Max(character.height * Mathf.Abs(scale.y) * 0.5f, radius);
+        Vector3 groundProbe = position + new Vector3(centerOffset.x, 2f, centerOffset.z);
+        if (!Physics.Raycast(groundProbe, Vector3.down, out RaycastHit hit, 4f,
+                Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore) ||
+            hit.transform.IsChildOf(transform) || Vector3.Angle(hit.normal, Vector3.up) > character.slopeLimit)
+            return false;
+
+        // En una pendiente, la parte redonda de la cápsula necesita un poco más de altura.
+        float footClearance = radius * (1f / hit.normal.y - 1f) + 0.02f;
+        position.y = hit.point.y + halfHeight - centerOffset.y + footClearance;
+        Vector3 center = position + centerOffset;
+        Vector3 segment = Vector3.up * (halfHeight - radius);
+
+        // Si hay un obstáculo junto a la puerta, mantengo al jugador dentro hasta que haya espacio.
+        return !Physics.CheckCapsule(center - segment, center + segment, radius,
+            Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore);
+    }
+
+    private void RestorePlayer()
+    {
+        isDriving = false;
+        if (carController != null)
+            carController.enabled = false;
+        if (thirdPersonCam != null && cameraSwitched)
+        {
+            thirdPersonCam.target = previousCameraTarget;
+            thirdPersonCam.distance = previousCameraDistance;
+        }
+        cameraSwitched = false;
+
+        if (playerObject != null)
+            playerObject.SetActive(true);
+    }
+
+    private void OnTriggerEnter(Collider other)
     {
         if (!isDriving && other.gameObject == playerObject)
         {
@@ -118,7 +177,7 @@ public class CarInteraction : MonoBehaviour
         }
     }
 
-    private void OnTriggerExit(Collider other) //detecta si el jugador surt de l'àrea d'interacció
+    private void OnTriggerExit(Collider other)
     {
         if (other.gameObject == playerObject)
         {

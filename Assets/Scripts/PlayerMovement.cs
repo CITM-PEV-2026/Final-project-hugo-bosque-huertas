@@ -1,7 +1,6 @@
 
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.XR;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -30,8 +29,6 @@ public class PlayerMovement : MonoBehaviour
 
     void OnEnable()
     {
-        inputActions.Movement.Enable();
-
         inputActions.Movement.Move.performed += OnMove;
         inputActions.Movement.Move.canceled += OnMove;
 
@@ -41,6 +38,7 @@ public class PlayerMovement : MonoBehaviour
         inputActions.Movement.Sprint.canceled += OnSprint;
 
         inputActions.Movement.Interact.performed += OnInteract;
+        inputActions.Movement.Enable();
     }
 
     void OnDisable()
@@ -56,6 +54,16 @@ public class PlayerMovement : MonoBehaviour
         inputActions.Movement.Interact.performed -= OnInteract;
 
         inputActions.Movement.Disable();
+
+        // Al subir al coche olvido el movimiento anterior para empezar quieto al bajar.
+        movimiento = Vector2.zero;
+        velocidadVertical = 0f;
+        pulsaCorrer = false;
+    }
+
+    void OnDestroy()
+    {
+        inputActions?.Dispose();
     }
 
     void OnMove(InputAction.CallbackContext context)
@@ -77,7 +85,7 @@ public class PlayerMovement : MonoBehaviour
         pulsaCorrer = context.ReadValueAsButton();
     }
 
-    inter nal bool CanHelpDeer => gameObject.activeInHierarchy;
+    internal bool CanHelpDeer => isActiveAndEnabled;
 
     void OnInteract(InputAction.CallbackContext context)
     {
