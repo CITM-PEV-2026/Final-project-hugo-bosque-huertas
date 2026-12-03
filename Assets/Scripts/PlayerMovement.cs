@@ -15,17 +15,11 @@ public class PlayerMovement : MonoBehaviour
     public float fuerzaSalto = 2f;
 
     public Transform camara;
-
-    [Header("Coche")]
-    public Transform asientoCoche;
-
     private float velocidadVertical;
     private Player inputActions;
     private Animator animator;
 
     private bool pulsaCorrer = false;
-    private bool cercaDelCoche = false;
-    private bool enElCoche = false;
 
     void Awake()
     {
@@ -47,8 +41,6 @@ public class PlayerMovement : MonoBehaviour
         inputActions.Movement.Sprint.canceled += OnSprint;
 
         inputActions.Movement.Interact.performed += OnInteract;
-
-        inputActions.Driving.ExitCar.performed += OnInteract;
     }
 
     void OnDisable()
@@ -63,10 +55,7 @@ public class PlayerMovement : MonoBehaviour
 
         inputActions.Movement.Interact.performed -= OnInteract;
 
-        inputActions.Driving.ExitCar.performed -= OnInteract;
-
         inputActions.Movement.Disable();
-        inputActions.Driving.Disable();
     }
 
     void OnMove(InputAction.CallbackContext context)
@@ -76,7 +65,7 @@ public class PlayerMovement : MonoBehaviour
 
     void OnJump(InputAction.CallbackContext context)
     {
-        if (controller.isGrounded && !enElCoche)
+        if (controller.isGrounded)
         {
             velocidadVertical = Mathf.Sqrt(fuerzaSalto * -2f * gravedad);
             animator.SetTrigger("jump");
@@ -88,22 +77,15 @@ public class PlayerMovement : MonoBehaviour
         pulsaCorrer = context.ReadValueAsButton();
     }
 
-    internal bool CanHelpDeer => !enElCoche && !cercaDelCoche;
+    internal bool CanHelpDeer => gameObject.activeInHierarchy;
 
     void OnInteract(InputAction.CallbackContext context)
     {
-        if (enElCoche)
-            SalirDelCoche();
-        else if (cercaDelCoche)
-            EntrarAlCoche();
-        else
-            DeerBehaviour.TryHelpClosest(transform);
+        DeerBehaviour.TryHelpClosest(transform);
     }
 
     void Update()
     {
-        if (enElCoche) return;
-
         // El personaje mira exactamente hacia donde apunta la cámara (siempre de espaldas)
         if (camara != null)
         {
@@ -143,47 +125,5 @@ public class PlayerMovement : MonoBehaviour
 
         velocidadVertical += gravedad * Time.deltaTime;
         controller.Move(Vector3.up * velocidadVertical * Time.deltaTime);
-    }
-
-    void EntrarAlCoche()
-    {
-        enElCoche = true;
-        controller.enabled = false;
-        animator.SetFloat("Speed", 0f);
-        animator.SetBool("isDriving", true);
-        animator.SetTrigger("enterCar");
-
-        inputActions.Movement.Disable();
-        inputActions.Driving.Enable();
-
-        if (asientoCoche != null)
-        {
-            transform.position = asientoCoche.position;
-            transform.rotation = asientoCoche.rotation;
-            transform.SetParent(asientoCoche);
-        }
-    }
-
-    void SalirDelCoche()
-    {
-        enElCoche = false;
-        transform.SetParent(null);
-        animator.SetBool("isDriving", false);
-        animator.SetTrigger("exitCar");
-
-        inputActions.Driving.Disable();
-        inputActions.Movement.Enable();
-
-        controller.enabled = true;
-    }
-
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.CompareTag("Car")) cercaDelCoche = true;
-    }
-
-    private void OnTriggerExit(Collider other)
-    {
-        if (other.CompareTag("Car")) cercaDelCoche = false;
     }
 }

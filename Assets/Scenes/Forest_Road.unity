@@ -1615,7 +1615,13 @@ PrefabInstance:
     - {fileID: -8793629817927167984, guid: acc497aa10e148348af71334465deac6, type: 3}
     - {fileID: 699592464891588011, guid: acc497aa10e148348af71334465deac6, type: 3}
     - {fileID: -1504512135690388296, guid: acc497aa10e148348af71334465deac6, type: 3}
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: acc497aa10e148348af71334465deac6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 184195394}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: acc497aa10e148348af71334465deac6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1163142564}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: acc497aa10e148348af71334465deac6, type: 3}
       insertIndex: -1
@@ -1626,7 +1632,44 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: acc497aa10e148348af71334465deac6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1997147322}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: acc497aa10e148348af71334465deac6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1997147325}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: acc497aa10e148348af71334465deac6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1997147326}
   m_SourcePrefab: {fileID: 100100000, guid: acc497aa10e148348af71334465deac6, type: 3}
+--- !u!1 &184195393
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 184195394}
+  m_Layer: 0
+  m_Name: PuntoSalida
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &184195394
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 184195393}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 11.894, y: 0, z: 0.307}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1997147324}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &201540487
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2875,7 +2918,6 @@ MonoBehaviour:
   gravedad: -9.81
   fuerzaSalto: 1
   camara: {fileID: 884977804}
-  asientoCoche: {fileID: 0}
 --- !u!143 &690449072
 CharacterController:
   m_ObjectHideFlags: 0
@@ -4179,6 +4221,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ce5762145e8637f40b72246b1ef29e97, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     - target: {fileID: 5873778063514434853, guid: ce5762145e8637f40b72246b1ef29e97, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -4750,6 +4796,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7672379840103587951, guid: 2edcb984110f4064198992c366041265, type: 3}
+--- !u!1 &1163142563
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1163142564}
+  m_Layer: 0
+  m_Name: CameraTargetCoche
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1163142564
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1163142563}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 12.956, y: -0, z: -0.087}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1997147324}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1183831450
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7026,8 +7103,51 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 2.3, y: 1.92, z: 4.35}
+  m_Size: {x: 4.5, y: 1.92, z: 4.35}
   m_Center: {x: 12.9, y: 0.12, z: -0.02}
+--- !u!4 &1997147324 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: acc497aa10e148348af71334465deac6, type: 3}
+  m_PrefabInstance: {fileID: 166844092}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1997147325
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1997147317}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c7b439b0b2de7f4e851f2f659581aee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CarInteraction
+  playerObject: {fileID: 690449070}
+  carController: {fileID: 1997147326}
+  thirdPersonCam: {fileID: 884977806}
+  playerCameraTarget: {fileID: 2057899384}
+  carCameraTarget: {fileID: 1163142564}
+  exitPoint: {fileID: 184195394}
+  playerCamDistance: 2.5
+  carCamDistance: 14
+  promptOffset: {x: 8, y: 0.5, z: 24}
+  interactAction: {fileID: 183125529013643176, guid: 1cdb2b066204b1b459c7a5ecea64d389, type: 3}
+--- !u!114 &1997147326
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1997147317}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07e8f1e8e6dc58c49b3c534f58f09539, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CarController
+  fuerzaMotor: 18
+  velocidadMaxima: 18
+  velocidadGiro: 90
+  invertirAdelante: 0
 --- !u!114 &1999992729
 MonoBehaviour:
   m_ObjectHideFlags: 0
