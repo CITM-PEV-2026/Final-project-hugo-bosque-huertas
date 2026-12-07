@@ -1,9 +1,9 @@
 using UnityEngine;
 
-// Este script controla el paseo, las animaciones y la interacción del ciervo.
+// Este script controla el paseo y el rescate de los animales que dejo en la escena.
 // Unity añade los componentes necesarios al poner el script en el objeto.
 [DisallowMultipleComponent]
-[RequireComponent(typeof(Animator), typeof(Rigidbody), typeof(BoxCollider))]
+[RequireComponent(typeof(Rigidbody), typeof(BoxCollider))]
 public class DeerBehaviour : MonoBehaviour
 {
     // Uso estos estados para saber qué está haciendo el ciervo en cada momento.
@@ -12,18 +12,30 @@ public class DeerBehaviour : MonoBehaviour
         Idle,
         Walk,
         Graze,
-        Helped
+        Helped,
+        Injured,
+        Recovering,
+        Retreat,
+        Safe
     }
 
     // Convierto los nombres de los estados del Animator en IDs y los guardo para reutilizarlos.
     private static readonly int IdleAnimation = Animator.StringToHash("Base Layer.Idle");
     private static readonly int WalkAnimation = Animator.StringToHash("Base Layer.Walk");
     private static readonly int EatAnimation = Animator.StringToHash("Base Layer.Eat");
+    private static readonly int InjuredAnimation = Animator.StringToHash("Base Layer.Injured");
+    private const float RecoverySeconds = 0.6f;
 
     // Desde el Inspector puedo asignar los objetos de la escena y ajustar el comportamiento.
     [SerializeField] private WorldManager worldManager;
     [SerializeField] private Transform player;
+    // Para cada animal herido pongo el punto de patrulla fuera de la carretera.
     [SerializeField] private Transform patrolPoint;
+    [SerializeField] private bool startsInjured;
+    // Si el modelo no tiene un clip de caída, asigno aquí solo el modelo que puedo tumbar.
+    [SerializeField] private Transform sidewaysVisual;
+    [SerializeField] private string injuredTarget = "al ciervo herido";
+    [SerializeField] private string helpFeedback = "Ciervo ayudado";
     [SerializeField, Min(0.1f)] private float walkSpeed = 1.1f;
     [SerializeField, Min(0.1f)] private float interactionDistance = 3f;
     [SerializeField, Min(0f)] private float helpModifier = 15f;
@@ -46,14 +58,27 @@ public class DeerBehaviour : MonoBehaviour
     private float feetOffset;
     private float activityTime;
     private float feedbackUntil;
+    private float standingAnimationSpeed;
+    private Vector3 standingColliderCenter;
+    private Vector3 standingColliderSize;
+    private Vector3 uprightVisualPosition;
+    private Quaternion uprightVisualRotation;
+    private Vector3 sidewaysOffset;
     // walkingOut indica si toca ir al punto de patrulla. wasHelped evita repetir la ayuda.
     private bool walkingOut = true;
     private bool wasHelped;
+    private int helpedFrame = -1;
 
     private void Awake()
     {
         // Busco los componentes del ciervo y, si está asignado, el script del jugador.
-        animator = GetComponent<Animator>();
+        animator = sidewaysVisual != null ? sidewaysVisual.GetComponentInChildren<Animator>() : GetComponent<Animator>();
+        if (animator == null)
+        {
+            Debug.LogError("El animal necesita un Animator para mostrar el rescate.", this);
+            enabled = false;
+            return;
+        }
         body = GetComponent<Rigidbody>();
         bodyCollider = GetComponent<BoxCollider>();
         if (player != null)
@@ -72,8 +97,66 @@ public class DeerBehaviour : MonoBehaviour
             body.position = grounded;
         }
 
-        // Empieza quieto antes de dar el primer paseo.
-        SetActivity(Activity.Idle, IdleAnimation, idleSeconds);
+        // El animal herido espera tumbado. Los demás empiezan con el paseo normal.
+        if (startsInjured)
+            WaitForHelp();
+        else
+            SetActivity(Activity.Idle, IdleAnimation, idleSeconds);
+    }
+
+    private void WaitForHelp()
+    {
+        // El ciervo tiene un clip de caída. Para los otros animales congelo el reposo y tumbo solo el modelo.
+        activity = Activity.Injured;
+        standingAnimationSpeed = animator.speed;
+        animator.Play(sidewaysVisual == null ? InjuredAnimation : IdleAnimation, 0, sidewaysVisual == null ? 1f : 0f);
+        animator.Update(0f);
+        animator.speed = 0f;
+
+        // Guardo la caja de pie para recuperarla al ayudar al animal.
+        standingColliderCenter = bodyCollider.center;
+        standingColliderSize = bodyCollider.size;
+        if (sidewaysVisual != null)
+        {
+            PrepareSidewaysPose();
+            return;
+        }
+
+        // Bajo la caja para que cubra al ciervo tumbado sin mover sus patas respecto al suelo.
+        Vector3 loweredSize = standingColliderSize;
+        loweredSize.x = Mathf.Max(loweredSize.x, standingColliderSize.y * 0.65f);
+        loweredSize.y *= 0.4f;
+        bodyCollider.size = loweredSize;
+        bodyCollider.center = standingColliderCenter + Vector3.up * ((loweredSize.y - standingColliderSize.y) * 0.5f);
+    }
+
+    private void PrepareSidewaysPose()
+    {
+        uprightVisualPosition = sidewaysVisual.localPosition;
+        uprightVisualRotation = sidewaysVisual.localRotation;
+        Quaternion roll = Quaternion.AngleAxis(90f, Vector3.forward);
+        sidewaysVisual.localRotation = roll * uprightVisualRotation;
+
+        // Giro la caja del prefab junto con el modelo y levanto el conjunto hasta apoyar su base.
+        Vector3 loweredSize = new Vector3(standingColliderSize.y, standingColliderSize.x, standingColliderSize.z);
+        Vector3 pivot = uprightVisualPosition;
+        Vector3 loweredCenter = pivot + roll * (standingColliderCenter - pivot);
+        float floor = standingColliderCenter.y - standingColliderSize.y * 0.5f;
+        sidewaysOffset = Vector3.up * (floor - loweredCenter.y + loweredSize.y * 0.5f);
+        sidewaysVisual.localPosition = uprightVisualPosition + sidewaysOffset;
+        bodyCollider.center = loweredCenter + sidewaysOffset;
+        bodyCollider.size = loweredSize;
+    }
+
+    private void LateUpdate()
+    {
+        if (sidewaysVisual == null || activity != Activity.Recovering)
+            return;
+
+        // Levanto el modelo poco a poco mientras vuelve al reposo. El Rigidbody se mantiene derecho.
+        float lying = Mathf.SmoothStep(0f, 1f, activityTime / RecoverySeconds);
+        sidewaysVisual.localPosition = uprightVisualPosition + sidewaysOffset * lying;
+        sidewaysVisual.localRotation = Quaternion.AngleAxis(90f * lying, Vector3.forward) * uprightVisualRotation;
     }
 
     private void FixedUpdate()
@@ -106,6 +189,20 @@ public class DeerBehaviour : MonoBehaviour
                 if (ActivityFinished())
                     SetActivity(Activity.Graze, EatAnimation, grazeSeconds);
                 break;
+            case Activity.Recovering:
+                // Le doy tiempo para ponerse en pie antes de empezar a caminar.
+                if (ActivityFinished())
+                {
+                    if (sidewaysVisual != null)
+                        sidewaysVisual.SetLocalPositionAndRotation(uprightVisualPosition, uprightVisualRotation);
+                    SetActivity(Activity.Retreat, WalkAnimation);
+                }
+                break;
+            case Activity.Retreat:
+                // Cuando llega al arcén se queda allí y deja libre la carretera.
+                if (patrolPoint == null || !WalkTowards(patrolPoint.position))
+                    SetActivity(Activity.Safe, IdleAnimation);
+                break;
         }
     }
 
@@ -118,34 +215,33 @@ public class DeerBehaviour : MonoBehaviour
         }
 
         // El recorrido alterna entre el punto de patrulla y el lugar donde empezó.
-        Vector3 position = body.position;
         Vector3 target = walkingOut ? patrolPoint.position : homePosition;
-        target.y = position.y;
-        Vector3 direction = target - position;
-
-        if (direction.sqrMagnitude < 0.01f)
+        if (!WalkTowards(target))
         {
-            // Al llegar, pasta y deja preparada la vuelta para el siguiente paseo.
+            // Al llegar o si se corta el suelo, pasta y deja preparada la vuelta.
             walkingOut = !walkingOut;
             SetActivity(Activity.Graze, EatAnimation, grazeSeconds);
-            return;
         }
+    }
+
+    private bool WalkTowards(Vector3 target)
+    {
+        Vector3 position = body.position;
+        target.y = position.y;
+        Vector3 direction = target - position;
+        if (direction.sqrMagnitude < 0.01f)
+            return false;
 
         // Primero lo giro hacia el destino. Cuando ya mira casi en esa dirección, doy el siguiente paso.
         if (!TurnTowards(direction))
-            return;
+            return true;
 
         Vector3 step = Vector3.MoveTowards(position, target, walkSpeed * Time.fixedDeltaTime);
-        if (TryGround(step, out Vector3 grounded))
-        {
-            body.MovePosition(grounded);
-        }
-        else
-        {
-            // Si no encuentro suelo donde pisar, lo paro y cambio el sentido del próximo paseo.
-            walkingOut = !walkingOut;
-            SetActivity(Activity.Graze, EatAnimation, grazeSeconds);
-        }
+        if (!TryGround(step, out Vector3 grounded))
+            return false;
+
+        body.MovePosition(grounded);
+        return true;
     }
 
     private bool TurnTowards(Vector3 direction)
@@ -233,13 +329,37 @@ public class DeerBehaviour : MonoBehaviour
             closest.Help();
     }
 
+    internal static bool HasInteractionPriority(Transform candidate)
+    {
+        // Si el jugador está entre el coche y el ciervo, esa E es para ayudar al ciervo.
+        foreach (DeerBehaviour deer in FindObjectsByType<DeerBehaviour>(FindObjectsSortMode.None))
+        {
+            if (deer.isActiveAndEnabled && (deer.CanBeHelpedBy(candidate) ||
+                (deer.player == candidate && deer.helpedFrame == Time.frameCount)))
+                return true;
+        }
+
+        return false;
+    }
+
     private void Help()
     {
         // Marco la ayuda como hecha para que este ciervo no vuelva a dar puntos.
         wasHelped = true;
-        // El aviso dura 2,5 segundos. La reacción usa Eat durante 1,5 segundos.
+        helpedFrame = Time.frameCount;
+        // El aviso dura 2,5 segundos. Si estaba herido, recupero la animación y la caja de pie.
         feedbackUntil = Time.time + 2.5f;
-        SetActivity(Activity.Helped, EatAnimation, 1.5f);
+        if (startsInjured)
+        {
+            animator.speed = standingAnimationSpeed;
+            bodyCollider.center = standingColliderCenter;
+            bodyCollider.size = standingColliderSize;
+            SetActivity(Activity.Recovering, IdleAnimation, RecoverySeconds);
+        }
+        else
+        {
+            SetActivity(Activity.Helped, EatAnimation, 1.5f);
+        }
         // Envío al WorldManager el modificador que está configurado en el Inspector.
         worldManager.ApplyModifier(helpModifier);
     }
@@ -263,13 +383,14 @@ public class DeerBehaviour : MonoBehaviour
 
         // Ajusto el tamaño al ancho de la pantalla y mantengo el recuadro dentro de sus bordes.
         float scale = Mathf.Clamp(Screen.width / 1280f, 1f, 2f);
-        float width = 190f * scale;
+        float width = (startsInjured ? 240f : 190f) * scale;
         float height = 32f * scale;
         float left = Mathf.Clamp(viewport.x * Screen.width - width * 0.5f, 0f, Screen.width - width);
         float top = Mathf.Clamp((1f - viewport.y) * Screen.height - height, 0f, Screen.height - height);
         if (promptStyle == null)
             promptStyle = new GUIStyle(GUI.skin.box) { alignment = TextAnchor.MiddleCenter };
         promptStyle.fontSize = Mathf.RoundToInt(17f * scale);
-        GUI.Box(new Rect(left, top, width, height), showFeedback ? "Ciervo ayudado" : "E · Ayudar al ciervo", promptStyle);
+        string prompt = startsInjured ? $"E · Ayudar {injuredTarget}" : "E · Ayudar al ciervo";
+        GUI.Box(new Rect(left, top, width, height), showFeedback ? helpFeedback : prompt, promptStyle);
     }
 }

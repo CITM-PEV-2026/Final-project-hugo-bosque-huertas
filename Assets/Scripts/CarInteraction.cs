@@ -19,6 +19,9 @@ public class CarInteraction : MonoBehaviour
 
     private bool playerInRange = false;
     private bool isDriving = false;
+
+    // Así otros scripts pueden saber si el jugador está conduciendo de verdad.
+    internal bool IsDriving => isDriving && carController != null && carController.isActiveAndEnabled;
     private GUIStyle promptStyle;
 
     private Player inputActions;
@@ -65,7 +68,9 @@ public class CarInteraction : MonoBehaviour
     {
         if (!isDriving && playerInRange)
         {
-            EnterCar();
+            // Si el ciervo está al alcance, dejo que el jugador use la E para ayudarlo.
+            if (playerObject != null && !DeerBehaviour.HasInteractionPriority(playerObject.transform))
+                EnterCar();
         }
         else if (isDriving)
         {
