@@ -22,43 +22,100 @@ public class LightingChange : MonoBehaviour
     public float utopianIntensity = 1.4f;
     public float dystopianIntensity = 0.4f;
 
+    [Header("Transicio")]
+    [SerializeField, Min(0f)] private float transitionDuration = 3f;
+
+    private bool started;
+    private bool transitioning;
+    private float transitionStart;
+    private Color startColor;
+    private float startIntensity;
+    private (Color Color, float Intensity) target;
+
     private void OnEnable()
     {
-        if (worldManager != null)
-            worldManager.OnWorldStateChanged += ChangeLighting;
+        if (worldManager == null)
+            return;
+
+        worldManager.OnWorldStateChanged += ChangeLighting;
+        if (started)
+            ApplyInitialLighting();
     }
 
     private void Start()
     {
-        if (worldManager != null)
-            ChangeLighting(worldManager.CurrentScore);
+        started = true;
+        ApplyInitialLighting();
+    }
+
+    private void ApplyInitialLighting()
+    {
+        if (worldManager == null || directionalLight == null)
+            return;
+
+        target = GetLighting(worldManager.CurrentScore);
+        ApplyLighting(target.Color, target.Intensity);
+    }
+
+    private (Color Color, float Intensity) GetLighting(float score)
+    {
+        if (score <= dystopianThreshold)
+            return (dystopianColor, dystopianIntensity);
+        if (score >= utopianThreshold)
+            return (utopianColor, utopianIntensity);
+
+        return (normalColor, normalIntensity);
     }
 
     private void ChangeLighting(float score)
     {
-        if (directionalLight == null)
+        if (!started || directionalLight == null)
             return;
 
-        if (score <= dystopianThreshold)
+        var next = GetLighting(score);
+        if (next.Equals(target))
+            return;
+
+        target = next;
+        startColor = directionalLight.color;
+        startIntensity = directionalLight.intensity;
+        transitionStart = Time.time;
+        transitioning = transitionDuration > 0f;
+        if (!transitioning)
+            ApplyLighting(target.Color, target.Intensity);
+    }
+
+    private void Update()
+    {
+        if (!transitioning || directionalLight == null)
+            return;
+
+        float progress = transitionDuration <= 0f ? 1f :
+            Mathf.Clamp01((Time.time - transitionStart) / transitionDuration);
+
+        if (progress >= 1f)
         {
-            directionalLight.color = dystopianColor;
-            directionalLight.intensity = dystopianIntensity;
+            ApplyLighting(target.Color, target.Intensity);
+            transitioning = false;
+            return;
         }
-        else if (score >= utopianThreshold)
-        {
-            directionalLight.color = utopianColor;
-            directionalLight.intensity = utopianIntensity;
-        }
-        else
-        {
-            directionalLight.color = normalColor;
-            directionalLight.intensity = normalIntensity;
-        }
+
+        float blend = Mathf.SmoothStep(0f, 1f, progress);
+        ApplyLighting(Color.Lerp(startColor, target.Color, blend),
+            Mathf.Lerp(startIntensity, target.Intensity, blend));
+    }
+
+    private void ApplyLighting(Color color, float intensity)
+    {
+        directionalLight.color = color;
+        directionalLight.intensity = intensity;
     }
 
     private void OnDisable()
     {
         if (worldManager != null)
             worldManager.OnWorldStateChanged -= ChangeLighting;
+
+        transitioning = false;
     }
 }

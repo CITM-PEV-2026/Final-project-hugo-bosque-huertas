@@ -26,22 +26,34 @@ public class FogChange : MonoBehaviour
 
     private Coroutine fogTransition;
     private int currentState = -1;
+    private bool started;
 
     private void OnEnable()
     {
-        if (worldManager != null)
-            worldManager.OnWorldStateChanged += ChangeFog;
+        if (worldManager == null)
+            return;
+
+        worldManager.OnWorldStateChanged += ChangeFog;
+        if (started)
+            ApplyFogForScore(worldManager.CurrentScore, immediate: true);
     }
 
     private void Start()
     {
+        started = true;
         RenderSettings.fogMode = FogMode.ExponentialSquared;
 
         if (worldManager != null)
-            ChangeFog(worldManager.CurrentScore);
+            ApplyFogForScore(worldManager.CurrentScore, immediate: true);
     }
 
     private void ChangeFog(float score)
+    {
+        if (started)
+            ApplyFogForScore(score, immediate: false);
+    }
+
+    private void ApplyFogForScore(float score, bool immediate)
     {
         float targetDensity;
         Color targetColor;
@@ -77,7 +89,16 @@ public class FogChange : MonoBehaviour
         currentState = newState;
 
         if (fogTransition != null)
+        {
             StopCoroutine(fogTransition);
+            fogTransition = null;
+        }
+
+        if (immediate || transitionDuration <= 0f)
+        {
+            ApplyFog(targetDensity, targetColor);
+            return;
+        }
 
         fogTransition = StartCoroutine(
             TransitionFog(targetDensity, targetColor)
@@ -118,13 +139,15 @@ public class FogChange : MonoBehaviour
             yield return null;
         }
 
-        RenderSettings.fogDensity = targetDensity;
-        RenderSettings.fogColor = targetColor;
-
-        // Desactivem la boira quan desapareix del tot
-        RenderSettings.fog = targetDensity > 0f;
-
+        ApplyFog(targetDensity, targetColor);
         fogTransition = null;
+    }
+
+    private static void ApplyFog(float density, Color color)
+    {
+        RenderSettings.fogDensity = density;
+        RenderSettings.fogColor = color;
+        RenderSettings.fog = density > 0f;
     }
 
     private void OnDisable()
