@@ -3528,7 +3528,7 @@ MonoBehaviour:
   neutralSkybox: {fileID: 2100000, guid: dcc08d4868d12a14fbf686890fa282ce, type: 2}
   utopianSkybox: {fileID: 2100000, guid: a9129e7b72e99f545b911d558cb33575, type: 2}
   dystopianSkybox: {fileID: 2100000, guid: c2fd797bbe0bb484db0b7e6c1f6db873, type: 2}
-  blendShader: {fileID: 4800000, guid: 8d8686d45865474297b4cfe5842fc9918, type: 3}
+  blendShader: {fileID: 4800000, guid: 8d8686d45865474297b4cfe5842fc991, type: 3}
   dystopianThreshold: 35
   utopianThreshold: 65
 --- !u!1 &507057653
