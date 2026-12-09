@@ -1,5 +1,5 @@
+using System.Collections.Generic;
 using UnityEngine;
-using System.Collections;
 
 public class RoadChange : MonoBehaviour
 {
@@ -19,123 +19,168 @@ public class RoadChange : MonoBehaviour
     [Min(0f)]
     public float transitionDuration = 3f;
 
-    private Coroutine roadTransition;
-    private int currentState = -1;
+    private static readonly int BlendUtopian = Shader.PropertyToID("_BlendUtopian");
+    private static readonly int BlendDystopian = Shader.PropertyToID("_BlendDystopian");
 
-    private static readonly int BlendUtopian =
-        Shader.PropertyToID("_BlendUtopian");
+    // Diversos trams poden referenciar el mateix material.
+    private static readonly Dictionary<(int, Material), RoadMaterialInstance> instances = new();
 
-    private static readonly int BlendDystopian =
-        Shader.PropertyToID("_BlendDystopian");
-
-    private void OnEnable()
-    {
-        if (worldManager != null)
-            worldManager.OnWorldStateChanged += ChangeRoad;
-    }
+    private bool started;
+    private (int Scene, Material Source) instanceKey;
+    private RoadMaterialInstance instance;
+    private WorldManager subscribedWorldManager;
 
     private void Start()
     {
-        if (worldManager != null)
-            ChangeRoad(worldManager.CurrentScore);
+        started = true;
+        BindMaterial();
+    }
+
+    private void OnEnable()
+    {
+        if (started)
+            BindMaterial();
+    }
+
+    private void BindMaterial()
+    {
+        if (worldManager == null || roadMaterial == null ||
+            !roadMaterial.HasProperty(BlendUtopian) || !roadMaterial.HasProperty(BlendDystopian))
+            return;
+
+        var scene = gameObject.scene;
+        instanceKey = (scene.handle, roadMaterial);
+        if (!instances.TryGetValue(instanceKey, out instance))
+        {
+            instance = new RoadMaterialInstance(roadMaterial);
+            instance.Target = GetBlend(worldManager.CurrentScore);
+            instance.ApplyBlend(instance.Target);
+
+            foreach (GameObject root in scene.GetRootGameObjects())
+            {
+                foreach (Renderer renderer in root.GetComponentsInChildren<Renderer>(true))
+                {
+                    if (ReplaceMaterial(renderer, roadMaterial, instance.Material))
+                        instance.Renderers.Add(renderer);
+                }
+            }
+
+            instances.Add(instanceKey, instance);
+        }
+
+        instance.Users++;
+        subscribedWorldManager = worldManager;
+        subscribedWorldManager.OnWorldStateChanged += ChangeRoad;
+    }
+
+    private Vector2 GetBlend(float score)
+    {
+        if (score <= dystopianThreshold)
+            return Vector2.up;
+        if (score >= utopianThreshold)
+            return Vector2.right;
+
+        return Vector2.zero;
     }
 
     private void ChangeRoad(float score)
     {
-        if (roadMaterial == null)
+        Vector2 target = GetBlend(score);
+        if (target == instance.Target)
             return;
 
-        float targetUtopian = 0f;
-        float targetDystopian = 0f;
-        int newState;
+        instance.StartBlend = instance.CurrentBlend;
+        instance.Target = target;
+        instance.StartTime = Time.time;
+        instance.Duration = transitionDuration;
 
-        if (score <= dystopianThreshold)
-        {
-            // Mon distopic
-            newState = 0;
-            targetDystopian = 1f;
-        }
-        else if (score >= utopianThreshold)
-        {
-            // Mon utopic
-            newState = 2;
-            targetUtopian = 1f;
-        }
-        else
-        {
-            // Mon normal
-            newState = 1;
-        }
-
-        if (newState == currentState)
-            return;
-
-        currentState = newState;
-
-        if (roadTransition != null)
-            StopCoroutine(roadTransition);
-
-        roadTransition = StartCoroutine(
-            TransitionRoad(targetUtopian, targetDystopian)
-        );
+        if (transitionDuration <= 0f)
+            instance.ApplyBlend(target);
     }
 
-    private IEnumerator TransitionRoad(
-        float targetUtopian, float targetDystopian)
+    private void Update()
     {
-        float initialUtopian =
-            roadMaterial.GetFloat(BlendUtopian);
+        if (instance == null || instance.CurrentBlend.Equals(instance.Target))
+            return;
 
-        float initialDystopian =
-            roadMaterial.GetFloat(BlendDystopian);
-
-        float elapsedTime = 0f;
-
-        while (elapsedTime < transitionDuration)
-        {
-            elapsedTime += Time.deltaTime;
-
-            float t = Mathf.Clamp01(
-                elapsedTime / transitionDuration
-            );
-
-            t = Mathf.SmoothStep(0f, 1f, t);
-
-            roadMaterial.SetFloat(
-                BlendUtopian,
-                Mathf.Lerp(initialUtopian, targetUtopian, t)
-            );
-
-            roadMaterial.SetFloat(
-                BlendDystopian,
-                Mathf.Lerp(initialDystopian, targetDystopian, t)
-            );
-
-            yield return null;
-        }
-
-        roadMaterial.SetFloat(
-            BlendUtopian, targetUtopian
-        );
-
-        roadMaterial.SetFloat(
-            BlendDystopian, targetDystopian
-        );
-
-        roadTransition = null;
+        float progress = Mathf.Clamp01((Time.time - instance.StartTime) / instance.Duration);
+        float blend = Mathf.SmoothStep(0f, 1f, progress);
+        instance.ApplyBlend(progress >= 1f
+            ? instance.Target
+            : Vector2.Lerp(instance.StartBlend, instance.Target, blend));
     }
 
     private void OnDisable()
     {
-        if (worldManager != null)
-            worldManager.OnWorldStateChanged -= ChangeRoad;
+        if (subscribedWorldManager != null)
+            subscribedWorldManager.OnWorldStateChanged -= ChangeRoad;
+        subscribedWorldManager = null;
 
-        if (roadTransition != null)
+        if (instance == null)
+            return;
+
+        instance.Users--;
+        if (instance.Users == 0)
         {
-            StopCoroutine(roadTransition);
-            roadTransition = null;
+            foreach (Renderer renderer in instance.Renderers)
+            {
+                if (renderer != null)
+                    ReplaceMaterial(renderer, instance.Material, instanceKey.Source);
+            }
+
+            instances.Remove(instanceKey);
+            Destroy(instance.Material);
         }
 
-        currentState = -1;
+        instance = null;
+    }
+
+    private static bool ReplaceMaterial(Renderer renderer, Material source, Material replacement)
+    {
+        Material[] materials = renderer.sharedMaterials;
+        bool replaced = false;
+        for (int i = 0; i < materials.Length; i++)
+        {
+            if (materials[i] != source)
+                continue;
+
+            materials[i] = replacement;
+            replaced = true;
+        }
+
+        if (replaced)
+            renderer.sharedMaterials = materials;
+
+        return replaced;
+    }
+
+    private sealed class RoadMaterialInstance
+    {
+        public readonly Material Material;
+        public readonly List<Renderer> Renderers = new();
+        public int Users;
+        public Vector2 CurrentBlend;
+        public Vector2 Target;
+        public Vector2 StartBlend;
+        public float StartTime;
+        public float Duration;
+
+        private bool hasBlend;
+
+        public RoadMaterialInstance(Material source)
+        {
+            Material = new Material(source);
+        }
+
+        public void ApplyBlend(Vector2 blend)
+        {
+            if (hasBlend && CurrentBlend.Equals(blend))
+                return;
+
+            hasBlend = true;
+            CurrentBlend = blend;
+            Material.SetFloat(BlendUtopian, blend.x);
+            Material.SetFloat(BlendDystopian, blend.y);
+        }
     }
 }

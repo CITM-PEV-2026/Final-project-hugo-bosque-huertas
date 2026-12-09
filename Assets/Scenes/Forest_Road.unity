@@ -318,7 +318,7 @@ PrefabInstance:
     - target: {fileID: -8289015120163705359, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -8205790586709515655, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -338,7 +338,7 @@ PrefabInstance:
     - target: {fileID: -6981962961982205536, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -6890732137324472143, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -370,7 +370,7 @@ PrefabInstance:
     - target: {fileID: -5551669380228903654, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -5349654623599507348, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -386,11 +386,11 @@ PrefabInstance:
     - target: {fileID: -4933376673229752347, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -4777050780427988423, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -4697698379192947923, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -398,15 +398,15 @@ PrefabInstance:
     - target: {fileID: -4514582053477408237, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -4308052203204240230, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -4219213286903575118, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -4213465282551975735, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -422,15 +422,15 @@ PrefabInstance:
     - target: {fileID: -3951463806056275879, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -3840548235406406184, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c57be20aff9eb5e4689160ad3b46ead0, type: 2}
+      objectReference: {fileID: 2100000, guid: b8840842b2571fa498747a5c213aa7d7, type: 2}
     - target: {fileID: -3766565447056840814, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -3655896957890243923, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -450,7 +450,7 @@ PrefabInstance:
     - target: {fileID: -3179674861682147654, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -3061536211521459352, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -474,11 +474,11 @@ PrefabInstance:
     - target: {fileID: -1916976570503978807, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -1669384516043246718, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c57be20aff9eb5e4689160ad3b46ead0, type: 2}
+      objectReference: {fileID: 2100000, guid: b8840842b2571fa498747a5c213aa7d7, type: 2}
     - target: {fileID: -1613466826595637411, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -502,15 +502,15 @@ PrefabInstance:
     - target: {fileID: -609578433728295586, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: -367320313876408023, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c57be20aff9eb5e4689160ad3b46ead0, type: 2}
+      objectReference: {fileID: 2100000, guid: b8840842b2571fa498747a5c213aa7d7, type: 2}
     - target: {fileID: -313759662098908780, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 26268199132900865, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -522,19 +522,19 @@ PrefabInstance:
     - target: {fileID: 360628820740190648, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 535759298651518432, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c57be20aff9eb5e4689160ad3b46ead0, type: 2}
+      objectReference: {fileID: 2100000, guid: b8840842b2571fa498747a5c213aa7d7, type: 2}
     - target: {fileID: 586236815038485049, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 685990029771916744, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 758400784170712106, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -574,7 +574,7 @@ PrefabInstance:
     - target: {fileID: 2582876022079647751, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 2595381618962478659, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -606,7 +606,7 @@ PrefabInstance:
     - target: {fileID: 3872083046944656026, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c57be20aff9eb5e4689160ad3b46ead0, type: 2}
+      objectReference: {fileID: 2100000, guid: b8840842b2571fa498747a5c213aa7d7, type: 2}
     - target: {fileID: 4271551054838749586, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -614,7 +614,7 @@ PrefabInstance:
     - target: {fileID: 4379307773141962801, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 4402208834361848766, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -626,7 +626,7 @@ PrefabInstance:
     - target: {fileID: 4465969765866628675, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 4909428218441681069, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -646,7 +646,7 @@ PrefabInstance:
     - target: {fileID: 6066238963125498083, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 6111303779626528972, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -654,7 +654,7 @@ PrefabInstance:
     - target: {fileID: 6121774379040777142, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 6432259109612769722, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -662,11 +662,11 @@ PrefabInstance:
     - target: {fileID: 6468670292369212440, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 6498671540769610679, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 6584935262189850032, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -674,7 +674,7 @@ PrefabInstance:
     - target: {fileID: 6691694140218819410, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 6708435970524733616, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -682,11 +682,11 @@ PrefabInstance:
     - target: {fileID: 6732887368870631100, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 6937459207875404967, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 7114902582409709656, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -694,7 +694,7 @@ PrefabInstance:
     - target: {fileID: 7399817586861679674, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 7521416587935155225, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -702,7 +702,7 @@ PrefabInstance:
     - target: {fileID: 8499030387361920946, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 8677788471186530290, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -710,15 +710,15 @@ PrefabInstance:
     - target: {fileID: 8791763557766034548, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 9034726970514067459, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 9069035969094652158, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: -2287678145215777406, guid: 2edcb984110f4064198992c366041265, type: 3}
@@ -1870,7 +1870,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -1887,7 +1887,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -2453,7 +2453,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -2470,7 +2470,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -2487,7 +2487,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -3157,7 +3157,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -3229,7 +3229,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -3595,7 +3595,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -3773,7 +3773,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -3812,7 +3812,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -3926,7 +3926,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -4102,7 +4102,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+  - {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4323,7 +4323,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+  - {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4385,7 +4385,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -4424,7 +4424,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -4463,7 +4463,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -4571,7 +4571,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+  - {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4753,7 +4753,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -5392,7 +5392,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -5814,7 +5814,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -6110,7 +6110,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -6400,7 +6400,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -6536,7 +6536,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+  - {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6581,7 +6581,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -6652,7 +6652,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -6792,7 +6792,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -6862,7 +6862,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -6879,7 +6879,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -6969,15 +6969,15 @@ PrefabInstance:
     - target: {fileID: 1111003598857342035, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 2261768607238230188, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 2477554415315817010, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 3861973215856129760, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -6989,7 +6989,7 @@ PrefabInstance:
     - target: {fileID: 4235760277930455907, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 4367712498246518172, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.004749
@@ -7053,11 +7053,11 @@ PrefabInstance:
     - target: {fileID: 6001273684124921907, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 6135929405567106428, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 6288789465551393449, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -7065,7 +7065,7 @@ PrefabInstance:
     - target: {fileID: 6300239795747737438, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 6669650775579373379, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -7077,7 +7077,7 @@ PrefabInstance:
     - target: {fileID: 6932253559119760511, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     - target: {fileID: 8845124765881050105, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -7085,7 +7085,7 @@ PrefabInstance:
     - target: {fileID: 8874306754135973435, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+      objectReference: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7222,7 +7222,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -7239,7 +7239,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -7256,7 +7256,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -7273,7 +7273,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -7290,7 +7290,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -7458,7 +7458,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -7657,7 +7657,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+  - {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7719,7 +7719,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -7971,7 +7971,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -8130,7 +8130,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -8238,7 +8238,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+  - {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8360,7 +8360,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -8426,7 +8426,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -8799,7 +8799,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -8838,7 +8838,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -9022,7 +9022,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -9132,7 +9132,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -9171,7 +9171,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -9248,7 +9248,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -9759,7 +9759,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -10225,7 +10225,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+  - {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10356,7 +10356,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f87d2d1eb9969804ba9805d64f98234e, type: 2}
+  - {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10746,7 +10746,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -10860,7 +10860,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -11114,7 +11114,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -11153,7 +11153,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -11223,7 +11223,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -11275,7 +11275,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3
@@ -11427,7 +11427,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  roadMaterial: {fileID: 0}
+  roadMaterial: {fileID: 2100000, guid: 8cfc1f0e08d9d6b4682ef05a02629401, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
   transitionDuration: 3

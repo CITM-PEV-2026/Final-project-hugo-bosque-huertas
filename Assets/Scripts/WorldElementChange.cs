@@ -17,12 +17,14 @@ public class WorldElementChange : MonoBehaviour
     [SerializeField, Range(50f, 100f)]
     private float utopianThreshold = 75f;
 
+    private float? pendingScore;
+
     private void OnEnable()
     {
         if (worldManager == null)
             return;
 
-        worldManager.OnWorldStateChanged += ChangeElement;
+        worldManager.OnWorldStateChanged += QueueElementChange;
     }
 
     private void Start()
@@ -34,7 +36,25 @@ public class WorldElementChange : MonoBehaviour
     private void OnDisable()
     {
         if (worldManager != null)
-            worldManager.OnWorldStateChanged -= ChangeElement;
+            worldManager.OnWorldStateChanged -= QueueElementChange;
+
+        pendingScore = null;
+    }
+
+    private void QueueElementChange(float score)
+    {
+        pendingScore = score;
+    }
+
+    private void LateUpdate()
+    {
+        // El terreno tiene colliders. Hay que esperar a que termine el paso de física.
+        if (!pendingScore.HasValue)
+            return;
+
+        float score = pendingScore.Value;
+        pendingScore = null;
+        ChangeElement(score);
     }
 
     private void ChangeElement(float score)
