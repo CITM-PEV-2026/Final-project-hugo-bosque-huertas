@@ -342,7 +342,7 @@ PrefabInstance:
     - target: {fileID: -6890732137324472143, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c57be20aff9eb5e4689160ad3b46ead0, type: 2}
+      objectReference: {fileID: 2100000, guid: b8840842b2571fa498747a5c213aa7d7, type: 2}
     - target: {fileID: -6553770726952855800, guid: 2edcb984110f4064198992c366041265, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -1355,11 +1355,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &79872513
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1373,11 +1372,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &79872514
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1391,11 +1389,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &79872515
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1409,11 +1406,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+  roadMaterial: {fileID: 2100000, guid: b8840842b2571fa498747a5c213aa7d7, type: 2}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &119195113
 GameObject:
   m_ObjectHideFlags: 0
@@ -1565,11 +1561,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d40f6b437eba28a4a88dedaf299efe42, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 5d51f530b1dc9464dbacd7a72eebfdf4, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 9e6afb657e7bd9a4295b281ec0ec5cea, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &151801647
 GameObject:
   m_ObjectHideFlags: 0
@@ -1676,11 +1671,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d40f6b437eba28a4a88dedaf299efe42, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 5d51f530b1dc9464dbacd7a72eebfdf4, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 9e6afb657e7bd9a4295b281ec0ec5cea, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1001 &166844092
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1876,11 +1870,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &203119978
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1894,11 +1887,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &220976417
 GameObject:
   m_ObjectHideFlags: 0
@@ -2461,11 +2453,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &280377618
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2479,11 +2470,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &280377619
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2497,11 +2487,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &280377620
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2515,11 +2504,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &280377621
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2533,11 +2521,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &280377622
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3103,11 +3090,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &426541839
 GameObject:
   m_ObjectHideFlags: 0
@@ -3171,11 +3157,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &437884778
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3244,11 +3229,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1001 &461676361
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3611,11 +3595,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &513880805
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3673,11 +3656,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &537148690
 GameObject:
   m_ObjectHideFlags: 0
@@ -3791,11 +3773,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &557812072
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3831,11 +3812,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &612784945
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3902,11 +3882,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &671430229 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5381203680498182755, guid: 2edcb984110f4064198992c366041265, type: 3}
@@ -3947,11 +3926,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!208 &684925095
 NavMeshObstacle:
   m_ObjectHideFlags: 0
@@ -4169,11 +4147,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &707428587
 GameObject:
   m_ObjectHideFlags: 0
@@ -4391,11 +4368,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &738094210
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4409,11 +4385,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &738094214
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -4449,11 +4424,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &749607844
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -4489,11 +4463,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &751640741
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -4643,11 +4616,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1001 &787532112
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4781,11 +4753,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &789143879
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -5421,11 +5392,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &861592139
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -5844,11 +5814,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &917798023
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -6141,11 +6110,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &983281271
 GameObject:
   m_ObjectHideFlags: 0
@@ -6432,11 +6400,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &993820864
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -6614,11 +6581,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1003971418
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -6686,11 +6652,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d40f6b437eba28a4a88dedaf299efe42, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 5d51f530b1dc9464dbacd7a72eebfdf4, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 9e6afb657e7bd9a4295b281ec0ec5cea, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1085584141
 GameObject:
   m_ObjectHideFlags: 0
@@ -6827,11 +6792,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1107180717
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -6898,11 +6862,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &1132623774
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6916,11 +6879,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1132623778
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -7260,11 +7222,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: d40f6b437eba28a4a88dedaf299efe42, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 5d51f530b1dc9464dbacd7a72eebfdf4, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: 9e6afb657e7bd9a4295b281ec0ec5cea, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &1183831466
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7278,11 +7239,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &1183831467
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7296,11 +7256,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &1183831468
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7314,11 +7273,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &1183831469
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7332,11 +7290,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1184148358
 GameObject:
   m_ObjectHideFlags: 0
@@ -7501,11 +7458,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1306688940
 GameObject:
   m_ObjectHideFlags: 0
@@ -7746,11 +7702,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &1323951564
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7764,11 +7719,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1323951568
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -8017,11 +7971,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1337347867
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -8177,11 +8130,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1389564019
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -8331,11 +8283,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1408630247 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3092909463584152300, guid: 2edcb984110f4064198992c366041265, type: 3}
@@ -8409,11 +8360,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1421541493
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -8476,11 +8426,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1445006959
 GameObject:
   m_ObjectHideFlags: 0
@@ -8850,11 +8799,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1471633989
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -8890,11 +8838,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1486314043
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -9058,11 +9005,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!114 &1571389503
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9076,11 +9022,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1607619163
 GameObject:
   m_ObjectHideFlags: 0
@@ -9187,11 +9132,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1664380732
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -9227,11 +9171,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1673059846 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -8676392910975764669, guid: 2edcb984110f4064198992c366041265, type: 3}
@@ -9305,11 +9248,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1744724379 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2edcb984110f4064198992c366041265, type: 3}
@@ -9817,11 +9759,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!208 &1816184755
 NavMeshObstacle:
   m_ObjectHideFlags: 0
@@ -10329,11 +10270,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1842051809
 GameObject:
   m_ObjectHideFlags: 0
@@ -10461,11 +10401,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1843685517 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -358088468555022053, guid: 2edcb984110f4064198992c366041265, type: 3}
@@ -10807,11 +10746,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1932068394
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -10922,11 +10860,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &1983334285 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6787004626735572144, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
@@ -11177,11 +11114,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &1999992733
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -11217,11 +11153,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &2007716949
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -11288,11 +11223,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &2024248174
 GameObject:
   m_ObjectHideFlags: 0
@@ -11341,11 +11275,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!64 &2033162697
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -11494,11 +11427,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadChange
   worldManager: {fileID: 496058620}
-  texturaNormal: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaUtopica: {fileID: 2800000, guid: 335550afefef63248a001c2c4c32808a, type: 3}
-  texturaDistopica: {fileID: 2800000, guid: bbad4fe39a5a11f4986fcf7bdf9ad1ae, type: 3}
+  roadMaterial: {fileID: 0}
   dystopianThreshold: 45
   utopianThreshold: 55
+  transitionDuration: 3
 --- !u!1 &2057899383
 GameObject:
   m_ObjectHideFlags: 0
