@@ -27,6 +27,8 @@ public class WorldElementChange : MonoBehaviour
 
     private float[][,,] groundMaps;
     private float[,,] blendedMap;
+    private bool normalAndUtopianShareGround;
+    private Vector3? appliedGroundWeights;
     private List<PaintedTree> paintedTrees;
     private TreeInstance[] treeBuffer;
     private int treeBufferStates;
@@ -199,6 +201,10 @@ public class WorldElementChange : MonoBehaviour
         if (singleLayer)
             resolution = 16;
 
+        normalAndUtopianShareGround = singleLayer &&
+            sources[0].terrainLayers[0] == sources[Utopian].terrainLayers[0];
+        appliedGroundWeights = null;
+
         runtimeData.terrainLayers = layers.ToArray();
         runtimeData.alphamapResolution = resolution;
         blendedMap = new float[resolution, resolution, layers.Count];
@@ -229,6 +235,13 @@ public class WorldElementChange : MonoBehaviour
 
     private void ApplyGround(Vector3 weights)
     {
+        // Only the combined weight matters when both states paint the same layer.
+        if (normalAndUtopianShareGround)
+            weights = new Vector3(1f - weights.z, 0f, weights.z);
+
+        if (appliedGroundWeights.HasValue && appliedGroundWeights.Value.Equals(weights))
+            return;
+
         for (int y = 0; y < blendedMap.GetLength(0); y++)
         {
             for (int x = 0; x < blendedMap.GetLength(1); x++)
@@ -243,6 +256,7 @@ public class WorldElementChange : MonoBehaviour
         }
 
         runtimeData.SetAlphamaps(0, 0, blendedMap);
+        appliedGroundWeights = weights;
     }
 
     private void PrepareTrees(TerrainData[] sources)
