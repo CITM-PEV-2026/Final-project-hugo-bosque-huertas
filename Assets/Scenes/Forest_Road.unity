@@ -1900,7 +1900,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!154 &220976418
 TerrainCollider:
   m_ObjectHideFlags: 0
@@ -3026,6 +3026,56 @@ MonoBehaviour:
   texturaNormal: {fileID: 2800000, guid: d7d995b446c4b50468fa1fac7eb16e25, type: 3}
   texturaUtopica: {fileID: 2800000, guid: bb1288c2c72f2044f9472c3c545aeac7, type: 3}
   texturaDistopica: {fileID: 2800000, guid: 8c5e3d2cc57b8924381ac2ac8b9c82a3, type: 3}
+--- !u!1 &426541839
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 426541841}
+  - component: {fileID: 426541840}
+  m_Layer: 0
+  m_Name: TerrainController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &426541840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 426541839}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e89d948065decc4898fa97fed0a5193, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldElementChange
+  worldManager: {fileID: 496058620}
+  normal: {fileID: 295239625}
+  utopico: {fileID: 1814354894}
+  distopico: {fileID: 220976417}
+  dystopianThreshold: 30
+  utopianThreshold: 75
+--- !u!4 &426541841
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 426541839}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 130.54453, y: 65.58717, z: -317.29654}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &437884774
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9341,7 +9391,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!154 &1814354895
 TerrainCollider:
   m_ObjectHideFlags: 0
@@ -11558,3 +11608,4 @@ SceneRoots:
   - {fileID: 2024248175}
   - {fileID: 119195114}
   - {fileID: 537148694}
+  - {fileID: 426541841}
