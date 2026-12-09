@@ -1,46 +1,58 @@
-
 using UnityEngine;
 
 public class RoadChange : MonoBehaviour
 {
     public WorldManager worldManager;
+
     public Texture texturaNormal;
     public Texture texturaUtopica;
     public Texture texturaDistopica;
 
-    Renderer objetoRenderer;
+    [Header("Llindars de puntuacio")]
+    [Range(0f, 50f)]
+    public float dystopianThreshold = 45f;
 
-    void Start()
+    [Range(50f, 100f)]
+    public float utopianThreshold = 55f;
+
+    private Renderer objetoRenderer;
+
+    private void Awake()
     {
         objetoRenderer = GetComponent<Renderer>();
-
-        worldManager.OnWorldChanged += CambiarTextura;
-
-        // Aplicar la textura del estado inicial
-        CambiarTextura(worldManager.estadoActual);
     }
 
-    void CambiarTextura(WorldManager.WorldState estado)
+    private void OnEnable()
     {
-        switch (estado)
+        if (worldManager != null)
+            worldManager.OnWorldStateChanged += CambiarTextura;
+    }
+
+    private void Start()
+    {
+        if (worldManager != null)
+            CambiarTextura(worldManager.CurrentScore);
+    }
+
+    private void CambiarTextura(float score)
+    {
+        if (score <= dystopianThreshold)
         {
-            case WorldManager.WorldState.Normal:
-                objetoRenderer.material.mainTexture = texturaNormal;
-                break;
-
-            case WorldManager.WorldState.Utopico:
-                objetoRenderer.material.mainTexture = texturaUtopica;
-                break;
-
-            case WorldManager.WorldState.Distopico:
-                objetoRenderer.material.mainTexture = texturaDistopica;
-                break;
+            objetoRenderer.material.mainTexture = texturaDistopica;
+        }
+        else if (score >= utopianThreshold)
+        {
+            objetoRenderer.material.mainTexture = texturaUtopica;
+        }
+        else
+        {
+            objetoRenderer.material.mainTexture = texturaNormal;
         }
     }
 
-    void OnDestroy()
+    private void OnDisable()
     {
         if (worldManager != null)
-            worldManager.OnWorldChanged -= CambiarTextura;
+            worldManager.OnWorldStateChanged -= CambiarTextura;
     }
 }

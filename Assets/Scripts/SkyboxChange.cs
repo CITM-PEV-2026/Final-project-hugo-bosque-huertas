@@ -7,7 +7,12 @@ public class SkyboxChange : MonoBehaviour
     [SerializeField] private Material neutralSkybox;
     [SerializeField] private Material utopianSkybox;
     [SerializeField] private Material dystopianSkybox;
+    [Header("Llindars de puntuacio")]
+    [SerializeField, Range(0f, 50f)]
+    private float dystopianThreshold = 35f;
 
+    [SerializeField, Range(50f, 100f)]
+    private float utopianThreshold = 65f;
     private WorldManager worldManager;
     private bool started;
 
@@ -43,15 +48,23 @@ public class SkyboxChange : MonoBehaviour
 
     private void ApplySkybox()
     {
-        Material skybox = worldManager.estadoActual switch
-        {
-            WorldManager.WorldState.Normal => neutralSkybox,
-            WorldManager.WorldState.Utopico => utopianSkybox,
-            WorldManager.WorldState.Distopico => dystopianSkybox,
-            _ => null
-        };
+        float score = worldManager.CurrentScore;
 
-        // Si el cielo sigue siendo el mismo, no hace falta volver a calcular la luz ambiental.
+        Material skybox;
+
+        if (score <= dystopianThreshold)
+        {
+            skybox = dystopianSkybox;
+        }
+        else if (score >= utopianThreshold)
+        {
+            skybox = utopianSkybox;
+        }
+        else
+        {
+            skybox = neutralSkybox;
+        }
+
         if (skybox == null || RenderSettings.skybox == skybox)
             return;
 
