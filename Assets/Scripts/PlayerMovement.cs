@@ -55,7 +55,7 @@ public class PlayerMovement : MonoBehaviour
 
         inputActions.Movement.Disable();
 
-        // Al subir al coche olvido el movimiento anterior para empezar quieto al bajar.
+        // Al subir al coche olvido el movimiento anterior para empezar quieto al bajar .
         movimiento = Vector2.zero;
         velocidadVertical = 0f;
         pulsaCorrer = false;
