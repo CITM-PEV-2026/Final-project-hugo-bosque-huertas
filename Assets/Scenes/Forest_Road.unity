@@ -1443,6 +1443,31 @@ Transform:
   - {fileID: 1616746732}
   - {fileID: 1184148359}
   - {fileID: 1899400387}
+  - {fileID: 2133100198}
+  - {fileID: 2133100150}
+  - {fileID: 2133100196}
+  - {fileID: 2133100227}
+  - {fileID: 2133100033}
+  - {fileID: 2133100190}
+  - {fileID: 2133100115}
+  - {fileID: 2133100130}
+  - {fileID: 2133100177}
+  - {fileID: 2133100042}
+  - {fileID: 2133100128}
+  - {fileID: 2133100134}
+  - {fileID: 2133100173}
+  - {fileID: 2133100113}
+  - {fileID: 2133100031}
+  - {fileID: 2133100188}
+  - {fileID: 2133100169}
+  - {fileID: 2133100229}
+  - {fileID: 2133100126}
+  - {fileID: 2133100186}
+  - {fileID: 2133100044}
+  - {fileID: 2133100069}
+  - {fileID: 2133100202}
+  - {fileID: 2133100020}
+  - {fileID: 2133100132}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &137896862
@@ -3498,7 +3523,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fd51de2c46060df438a376bc2d448846, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WorldManager
-  initialScore: 89
+  initialScore: 100
   reactToScoreChanges: 1
 --- !u!4 &496058621
 Transform:
@@ -7429,6 +7454,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c3bbd435b5a6045c3b223981c39b7bee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WildlifeSpawner
+  worldManager: {fileID: 496058620}
   player: {fileID: 690449073}
   spawnMap: {fileID: 4900000, guid: 517d92ca724994c63ae7aeaf5614c497, type: 3}
   species:
@@ -7448,6 +7474,7 @@ MonoBehaviour:
     habitats: 3
     playerHeightRatio: 0.72
   maxAnimalsPerZone: 2
+  utopianPopulation: 100
   seedOverride: 0
 --- !u!114 &1253411022
 MonoBehaviour:
@@ -11724,6 +11751,4646 @@ Transform:
   - {fileID: 1828249249}
   m_Father: {fileID: 2024248175}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100001}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.96698, y: 0.1974, z: -3.8113022}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100044}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100002
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100033}
+    m_Modifications:
+    - target: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_Name
+      value: Ciervo con astas herido
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.72236115
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.69151604
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 2218465393929221309, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100006}
+  m_SourcePrefab: {fileID: 100100000, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+--- !u!4 &2133100003 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100002}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100004 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8607323176207537715, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100002}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100005 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100002}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100005}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100211}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100004}
+  injuredTarget: al ciervo herido
+  helpFeedback: Ciervo ayudado
+  walkSpeed: 2.3
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1001 &2133100007
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100169}
+    m_Modifications:
+    - target: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_Name
+      value: Zorro herido
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.46174332
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.8870136
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 1767985666324508158, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100011}
+  m_SourcePrefab: {fileID: 100100000, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+--- !u!4 &2133100008 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100007}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100009 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3388280216586001913, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100007}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100010 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100007}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100099}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100009}
+  injuredTarget: al zorro herido
+  helpFeedback: Zorro ayudado
+  walkSpeed: 2.1
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100012
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100013}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100013
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100012}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.6958008, y: 0.119099975, z: 5.2850037}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100130}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100014
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100227}
+    m_Modifications:
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.034999847
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.1521287
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.9883607
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_Name
+      value: Lobo herido
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 12335728414835831, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100018}
+  m_SourcePrefab: {fileID: 100100000, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+--- !u!4 &2133100015 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100014}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100016 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5019898400475822629, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100014}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100017 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100014}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100017}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100029}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100016}
+  injuredTarget: al lobo herido
+  helpFeedback: Lobo ayudado
+  walkSpeed: 2.4
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100019
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100020}
+  m_Layer: 0
+  m_Name: "Rescate 29 \xB7 sureste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100020
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100019}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 289.7441, y: 72.98, z: -538.7432}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100179}
+  - {fileID: 2133100071}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100021
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100188}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.98836225
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.1521186
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_Name
+      value: Ciervo herido en la carretera
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100027}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100026}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100025}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100024}
+  m_SourcePrefab: {fileID: 100100000, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+--- !u!4 &2133100022 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+  m_PrefabInstance: {fileID: 2133100021}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100023 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+  m_PrefabInstance: {fileID: 2133100021}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100023}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100101}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 0}
+  injuredTarget: al ciervo herido
+  helpFeedback: Ciervo ayudado
+  walkSpeed: 2.1
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!54 &2133100025
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100023}
+  serializedVersion: 5
+  m_Mass: 65
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 3
+--- !u!65 &2133100026
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100023}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.62444, y: 4.3446, z: 4.67304}
+  m_Center: {x: -0.00619, y: 2.13559, z: 0.47525}
+--- !u!95 &2133100027
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100023}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9d77832a9060495d947f7129cb738215, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &2133100028
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100029}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100029
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100028}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.1524963, y: 0.30109978, z: -4.1085052}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100227}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100030
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100031}
+  m_Layer: 0
+  m_Name: "Rescate 20 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100031
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100030}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -73.0036, y: -0.6023, z: 560.3149}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100194}
+  - {fileID: 2133100108}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100032
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100033}
+  m_Layer: 0
+  m_Name: "Rescate 10 \xB7 suroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100033
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100032}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -245.4458, y: 0.6743, z: -37.3227}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100211}
+  - {fileID: 2133100003}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100034
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100132}
+    m_Modifications:
+    - target: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_Name
+      value: Ciervo con astas herido
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035003662
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.3007037
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.9537176
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 2218465393929221309, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100038}
+  m_SourcePrefab: {fileID: 100100000, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+--- !u!4 &2133100035 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100034}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100036 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8607323176207537715, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100034}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100037 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100034}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100037}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100192}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100036}
+  injuredTarget: al ciervo herido
+  helpFeedback: Ciervo ayudado
+  walkSpeed: 2.3
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100039
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100040}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100040
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100039}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.413601, y: 0.19779968, z: 4.4136963}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100198}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100041
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100042}
+  m_Layer: 0
+  m_Name: "Rescate 15 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100042
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100041}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -229.5338, y: -0.7357, z: 338.2424}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100200}
+  - {fileID: 2133100204}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100043
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100044}
+  m_Layer: 0
+  m_Name: "Rescate 26 \xB7 noreste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100044
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100043}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 362.6258, y: -0.0792, z: 81.1773}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100001}
+  - {fileID: 2133100119}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100045
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100046}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100046
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100045}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.3885994, y: 0.42939997, z: 5.7667084}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100113}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100047
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100048}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100048
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100047}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.405609, y: 0.07980001, z: 3.1209106}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100177}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100049
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100190}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.034999847
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.53729385
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.8433952
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_Name
+      value: Ciervo herido en la carretera
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100055}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100054}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100053}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100052}
+  m_SourcePrefab: {fileID: 100100000, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+--- !u!4 &2133100050 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+  m_PrefabInstance: {fileID: 2133100049}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100051 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+  m_PrefabInstance: {fileID: 2133100049}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100051}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100209}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 0}
+  injuredTarget: al ciervo herido
+  helpFeedback: Ciervo ayudado
+  walkSpeed: 2.1
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!54 &2133100053
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100051}
+  serializedVersion: 5
+  m_Mass: 65
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 3
+--- !u!65 &2133100054
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100051}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.62444, y: 4.3446, z: 4.67304}
+  m_Center: {x: -0.00619, y: 2.13559, z: 0.47525}
+--- !u!95 &2133100055
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100051}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9d77832a9060495d947f7129cb738215, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!1001 &2133100056
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100134}
+    m_Modifications:
+    - target: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_Name
+      value: Zorro herido
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.42261836
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.90630776
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 1767985666324508158, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100060}
+  m_SourcePrefab: {fileID: 100100000, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+--- !u!4 &2133100057 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100056}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100058 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3388280216586001913, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100056}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100059 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100056}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100223}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100058}
+  injuredTarget: al zorro herido
+  helpFeedback: Zorro ayudado
+  walkSpeed: 2.1
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1001 &2133100061
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100128}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.99619466
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.087156415
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_Name
+      value: Ciervo herido en la carretera
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100067}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100066}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100065}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100064}
+  m_SourcePrefab: {fileID: 100100000, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+--- !u!4 &2133100062 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+  m_PrefabInstance: {fileID: 2133100061}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100063 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+  m_PrefabInstance: {fileID: 2133100061}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100064
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100087}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 0}
+  injuredTarget: al ciervo herido
+  helpFeedback: Ciervo ayudado
+  walkSpeed: 2.1
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!54 &2133100065
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100063}
+  serializedVersion: 5
+  m_Mass: 65
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 3
+--- !u!65 &2133100066
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100063}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.62444, y: 4.3446, z: 4.67304}
+  m_Center: {x: -0.00619, y: 2.13559, z: 0.47525}
+--- !u!95 &2133100067
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100063}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9d77832a9060495d947f7129cb738215, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &2133100068
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100069}
+  m_Layer: 0
+  m_Name: "Rescate 27 \xB7 sureste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100069
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100068}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 334.7177, y: 59.8546, z: -311.2108}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100117}
+  - {fileID: 2133100181}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100070
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100020}
+    m_Modifications:
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035003662
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6915139
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7223632
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_Name
+      value: Lobo herido
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 12335728414835831, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100074}
+  m_SourcePrefab: {fileID: 100100000, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+--- !u!4 &2133100071 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100070}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100072 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5019898400475822629, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100070}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100073 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100070}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100179}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100072}
+  injuredTarget: al lobo herido
+  helpFeedback: Lobo ayudado
+  walkSpeed: 2.4
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100075
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100076}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100076
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100075}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.766693, y: 0.27220154, z: -2.3887024}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100202}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100077
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100078}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100078
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100077}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.4533005, y: -0.01210022, z: -5.423889}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100150}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100079
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100150}
+    m_Modifications:
+    - target: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_Name
+      value: Zorro herido
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.034999847
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.34202227
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.9396919
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 1767985666324508158, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100083}
+  m_SourcePrefab: {fileID: 100100000, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+--- !u!4 &2133100080 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100079}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100081 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3388280216586001913, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100079}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100082 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100079}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100082}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100078}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100081}
+  injuredTarget: al zorro herido
+  helpFeedback: Zorro ayudado
+  walkSpeed: 2.1
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100084
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100085}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100085
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100084}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.3887024, y: 0.46599996, z: 5.7667084}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100186}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100086
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100087}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100087
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100086}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.405594, y: 0.00049996376, z: 3.1209106}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100128}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100088
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100202}
+    m_Modifications:
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.99999994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.99999994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035003662
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.152119
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.9883622
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_Name
+      value: Oveja herida
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 7717943869233603733, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100092}
+  m_SourcePrefab: {fileID: 100100000, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+--- !u!4 &2133100089 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100088}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100090 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7731733140233167445, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100088}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100091 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100088}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100091}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100076}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100090}
+  injuredTarget: a la oveja herida
+  helpFeedback: Oveja ayudada
+  walkSpeed: 2
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1001 &2133100093
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100130}
+    m_Modifications:
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.99999994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.99999994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.034999967
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8549111
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.5187746
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_Name
+      value: Oveja herida
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 7717943869233603733, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100097}
+  m_SourcePrefab: {fileID: 100100000, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+--- !u!4 &2133100094 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100093}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100095 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7731733140233167445, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100093}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100096 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100093}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100013}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100095}
+  injuredTarget: a la oveja herida
+  helpFeedback: Oveja ayudada
+  walkSpeed: 2
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100098
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100099}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100099
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100098}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.5890007, y: 0.10820001, z: 1.4974976}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100169}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100100
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100101}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100101
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100100}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.8113976, y: 0.13949996, z: 4.9670105}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100188}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100102
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100126}
+    m_Modifications:
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.95371747
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.3007043
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_Name
+      value: Lobo herido
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 12335728414835831, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100106}
+  m_SourcePrefab: {fileID: 100100000, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+--- !u!4 &2133100103 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100102}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100104 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5019898400475822629, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100102}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100105 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100102}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100171}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100104}
+  injuredTarget: al lobo herido
+  helpFeedback: Lobo ayudado
+  walkSpeed: 2.4
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1001 &2133100107
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100031}
+    m_Modifications:
+    - target: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_Name
+      value: Ciervo con astas herido
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.021816157
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.999762
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 2218465393929221309, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100111}
+  m_SourcePrefab: {fileID: 100100000, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+--- !u!4 &2133100108 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100107}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100109 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8607323176207537715, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100107}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100110 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100107}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100194}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100109}
+  injuredTarget: al ciervo herido
+  helpFeedback: Ciervo ayudado
+  walkSpeed: 2.3
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100112
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100113}
+  m_Layer: 0
+  m_Name: "Rescate 19 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100113
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100112}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -43.1608, y: -1.6613, z: 171.4885}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100046}
+  - {fileID: 2133100138}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100114
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100115}
+  m_Layer: 0
+  m_Name: "Rescate 12 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100115
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100114}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -383.1283, y: 1.2397, z: 244.6785}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100175}
+  - {fileID: 2133100145}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100116
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100117}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100117
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100116}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 6.1884766, y: 0.48400116, z: -0.8147278}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100069}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100118
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100044}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.77988434
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.6259237
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_Name
+      value: Ciervo herido en la carretera
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100124}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100123}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100122}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100121}
+  m_SourcePrefab: {fileID: 100100000, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+--- !u!4 &2133100119 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+  m_PrefabInstance: {fileID: 2133100118}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100120 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+  m_PrefabInstance: {fileID: 2133100118}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100001}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 0}
+  injuredTarget: al ciervo herido
+  helpFeedback: Ciervo ayudado
+  walkSpeed: 2.1
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!54 &2133100122
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100120}
+  serializedVersion: 5
+  m_Mass: 65
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 3
+--- !u!65 &2133100123
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100120}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.62444, y: 4.3446, z: 4.67304}
+  m_Center: {x: -0.00619, y: 2.13559, z: 0.47525}
+--- !u!95 &2133100124
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100120}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9d77832a9060495d947f7129cb738215, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &2133100125
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100126}
+  m_Layer: 0
+  m_Name: "Rescate 24 \xB7 noreste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100126
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100125}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 234.1717, y: -0.5856, z: 129.346}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100171}
+  - {fileID: 2133100103}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100127
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100128}
+  m_Layer: 0
+  m_Name: "Rescate 16 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100128
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100127}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -247.5104, y: -0.9022, z: 518.1236}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100087}
+  - {fileID: 2133100062}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100129
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100130}
+  m_Layer: 0
+  m_Name: "Rescate 13 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100130
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100129}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -364.2575, y: -1.6751, z: 322.4121}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100013}
+  - {fileID: 2133100094}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100131
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100132}
+  m_Layer: 0
+  m_Name: "Rescate 30 \xB7 sureste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100132
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100131}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 216.2759, y: 76.4768, z: -575.702}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100192}
+  - {fileID: 2133100035}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100133
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100134}
+  m_Layer: 0
+  m_Name: "Rescate 17 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100134
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100133}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -95.9308, y: -0.6014, z: 266.3978}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100223}
+  - {fileID: 2133100057}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100135
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100136}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100136
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100135}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.4002075, y: -0.11710003, z: -4.4001923}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100196}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100137
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100113}
+    m_Modifications:
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.034999967
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.96004885
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.27983248
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_Name
+      value: Lobo herido
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 12335728414835831, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100141}
+  m_SourcePrefab: {fileID: 100100000, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+--- !u!4 &2133100138 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100137}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100139 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5019898400475822629, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100137}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100140 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100137}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100046}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100139}
+  injuredTarget: al lobo herido
+  helpFeedback: Lobo ayudado
+  walkSpeed: 2.4
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100142
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100143}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100143
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100142}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.1113892, y: 0.12310004, z: 5.389221}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100173}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100144
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100115}
+    m_Modifications:
+    - target: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_Name
+      value: Zorro herido
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.034999967
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9396927
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.34202015
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 1767985666324508158, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100148}
+  m_SourcePrefab: {fileID: 100100000, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+--- !u!4 &2133100145 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100144}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100146 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3388280216586001913, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100144}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100147 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100144}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100175}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100146}
+  injuredTarget: al zorro herido
+  helpFeedback: Zorro ayudado
+  walkSpeed: 2.1
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100149
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100150}
+  m_Layer: 0
+  m_Name: "Rescate 07 \xB7 suroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100150
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100149}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -124.3241, y: 16.3205, z: -228.3388}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100078}
+  - {fileID: 2133100080}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100151
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100196}
+    m_Modifications:
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.99999994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.99999994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.034999996
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7372779
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.67558956
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_Name
+      value: Oveja herida
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 7717943869233603733, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100155}
+  m_SourcePrefab: {fileID: 100100000, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+--- !u!4 &2133100152 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100151}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100153 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7731733140233167445, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100151}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100154 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100151}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100136}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100153}
+  injuredTarget: a la oveja herida
+  helpFeedback: Oveja ayudada
+  walkSpeed: 2
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1001 &2133100156
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100198}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.034999847
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6755942
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.73727375
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      propertyPath: m_Name
+      value: Ciervo herido en la carretera
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100162}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100161}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100160}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100159}
+  m_SourcePrefab: {fileID: 100100000, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+--- !u!4 &2133100157 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+  m_PrefabInstance: {fileID: 2133100156}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100158 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2de8958c96d524bb5a6532d4e1d4cf82, type: 3}
+  m_PrefabInstance: {fileID: 2133100156}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100158}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100040}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 0}
+  injuredTarget: al ciervo herido
+  helpFeedback: Ciervo ayudado
+  walkSpeed: 2.1
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!54 &2133100160
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100158}
+  serializedVersion: 5
+  m_Mass: 65
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 3
+--- !u!65 &2133100161
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100158}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.62444, y: 4.3446, z: 4.67304}
+  m_Center: {x: -0.00619, y: 2.13559, z: 0.47525}
+--- !u!95 &2133100162
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100158}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9d77832a9060495d947f7129cb738215, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!1001 &2133100163
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100177}
+    m_Modifications:
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.034999967
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9961946
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.08715703
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      propertyPath: m_Name
+      value: Lobo herido
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 12335728414835831, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100167}
+  m_SourcePrefab: {fileID: 100100000, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+--- !u!4 &2133100164 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1446338217127472648, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100163}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100165 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5019898400475822629, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100163}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100166 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5271579245371488289, guid: 6d4ad3445c243414b9868afe91a49f8c, type: 3}
+  m_PrefabInstance: {fileID: 2133100163}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100048}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100165}
+  injuredTarget: al lobo herido
+  helpFeedback: Lobo ayudado
+  walkSpeed: 2.4
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100168
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100169}
+  m_Layer: 0
+  m_Name: "Rescate 22 \xB7 noreste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100169
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100168}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 38.5065, y: -0.7242, z: 385.506}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100099}
+  - {fileID: 2133100008}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100170
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100171}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100171
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100170}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.610611, y: 0.35450003, z: 6.010803}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100126}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100172
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100173}
+  m_Layer: 0
+  m_Name: "Rescate 18 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100173
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100172}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -160.3422, y: -0.7742, z: 538.983}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100143}
+  - {fileID: 2133100218}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100174
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100175}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100175
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100174}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.241791, y: 0.54640007, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100115}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100176
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100177}
+  m_Layer: 0
+  m_Name: "Rescate 14 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100177
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100176}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -300.9272, y: -1.1181, z: 422.2095}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100048}
+  - {fileID: 2133100164}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100178
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100179}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100179
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100178}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.7998047, y: 0.13929749, z: 4.9520264}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100020}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100180
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100069}
+    m_Modifications:
+    - target: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_Name
+      value: Zorro herido
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.034999847
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9320079
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.362438
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 1767985666324508158, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100184}
+  m_SourcePrefab: {fileID: 100100000, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+--- !u!4 &2133100181 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9072137583251373283, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100180}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100182 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3388280216586001913, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100180}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100183 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4632232972471550852, guid: 861a0c9933eab4ad9ae1b6666f3b155e, type: 3}
+  m_PrefabInstance: {fileID: 2133100180}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100183}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100117}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100182}
+  injuredTarget: al zorro herido
+  helpFeedback: Zorro ayudado
+  walkSpeed: 2.1
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100185
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100186}
+  m_Layer: 0
+  m_Name: "Rescate 25 \xB7 noreste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100186
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100185}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 307.8347, y: -0.6008, z: 128.892}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100085}
+  - {fileID: 2133100213}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100187
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100188}
+  m_Layer: 0
+  m_Name: "Rescate 21 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100188
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100187}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -34.3533, y: -0.7154, z: 450.8082}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100101}
+  - {fileID: 2133100022}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100189
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100190}
+  m_Layer: 0
+  m_Name: "Rescate 11 \xB7 noroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100190
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100189}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -357.9264, y: 11.8849, z: 35.2507}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100209}
+  - {fileID: 2133100050}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100191
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100192}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100192
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100191}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.615509, y: 0.034698486, z: -6.0290527}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100132}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100193
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100194}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100194
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100193}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.8767014, y: 0.14929998, z: -3.7420044}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100031}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100195
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100196}
+  m_Layer: 0
+  m_Name: "Rescate 08 \xB7 suroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100196
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100195}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -193.4955, y: -0.4089, z: -134.723}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100136}
+  - {fileID: 2133100152}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100197
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100198}
+  m_Layer: 0
+  m_Name: "Rescate 06 \xB7 suroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100198
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100197}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -23.4456, y: 17.8368, z: -169.6731}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100040}
+  - {fileID: 2133100157}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100199
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100200}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100200
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100199}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.7996979, y: 0.14829999, z: 4.9519043}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100042}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100201
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100202}
+  m_Layer: 0
+  m_Name: "Rescate 28 \xB7 sureste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100202
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100201}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 348.8346, y: 66.4675, z: -481.8131}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100076}
+  - {fileID: 2133100089}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100203
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100042}
+    m_Modifications:
+    - target: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_Name
+      value: Ciervo con astas herido
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6915145
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7223626
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 2218465393929221309, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100207}
+  m_SourcePrefab: {fileID: 100100000, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+--- !u!4 &2133100204 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100203}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100205 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8607323176207537715, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100203}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100206 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100203}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100200}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100205}
+  injuredTarget: al ciervo herido
+  helpFeedback: Ciervo ayudado
+  walkSpeed: 2.3
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100208
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100209}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100209
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100208}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.4878235, y: 0.2908001, z: 3.1682968}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100190}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100210
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100211}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100211
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100210}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.7651062, y: 0.12009996, z: 4.9067}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100033}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100212
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100186}
+    m_Modifications:
+    - target: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_Name
+      value: Ciervo con astas herido
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.960051
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.27982524
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 2218465393929221309, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100216}
+  m_SourcePrefab: {fileID: 100100000, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+--- !u!4 &2133100213 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4649487438527944619, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100212}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100214 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8607323176207537715, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100212}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100215 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4345306372620233725, guid: da98e993f136549dc9212a7a22a03ccb, type: 3}
+  m_PrefabInstance: {fileID: 2133100212}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100215}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100085}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100214}
+  injuredTarget: al ciervo herido
+  helpFeedback: Ciervo ayudado
+  walkSpeed: 2.3
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1001 &2133100217
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100173}
+    m_Modifications:
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.99999994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.99999994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.76604795
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6427834
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_Name
+      value: Oveja herida
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 7717943869233603733, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100221}
+  m_SourcePrefab: {fileID: 100100000, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+--- !u!4 &2133100218 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100217}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100219 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7731733140233167445, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100217}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100220 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100217}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100143}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100219}
+  injuredTarget: a la oveja herida
+  helpFeedback: Oveja ayudada
+  walkSpeed: 2
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &2133100222
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100223}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100223
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100222}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.9821, y: 0.0804, z: 3.8228}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100134}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100224
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100225}
+  m_Layer: 0
+  m_Name: "Arc\xE9n seguro"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100225
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100224}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.3138, z: 6.2417984}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133100229}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100226
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100227}
+  m_Layer: 0
+  m_Name: "Rescate 09 \xB7 suroeste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100227
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100226}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -284.6424, y: -5.3777, z: -176.2757}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100029}
+  - {fileID: 2133100015}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2133100228
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133100229}
+  m_Layer: 0
+  m_Name: "Rescate 23 \xB7 noreste"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133100229
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100228}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 164.8709, y: -0.5989, z: 108.8488}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2133100225}
+  - {fileID: 2133100231}
+  m_Father: {fileID: 119195114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2133100230
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2133100229}
+    m_Modifications:
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.99999994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.99999994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035000026
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8870109
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4617486
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      propertyPath: m_Name
+      value: Oveja herida
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 7717943869233603733, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133100234}
+  m_SourcePrefab: {fileID: 100100000, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+--- !u!4 &2133100231 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3179015885739532538, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100230}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2133100232 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7731733140233167445, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100230}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2133100233 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5763298161068554327, guid: a67b1e75103994fc0af03a59d474982d, type: 3}
+  m_PrefabInstance: {fileID: 2133100230}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133100234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133100233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfc6f11dbf6f4712938bb859333a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DeerBehaviour
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  patrolPoint: {fileID: 2133100225}
+  startsInjured: 1
+  sidewaysVisual: {fileID: 2133100232}
+  injuredTarget: a la oveja herida
+  helpFeedback: Oveja ayudada
+  walkSpeed: 2
+  interactionDistance: 3
+  helpModifier: 15
+  idleSeconds: 2
+  grazeSeconds: 4
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
 --- !u!1001 &6241449481956343977
 PrefabInstance:
   m_ObjectHideFlags: 0

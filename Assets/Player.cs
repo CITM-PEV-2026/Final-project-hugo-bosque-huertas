@@ -261,6 +261,15 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Boost"",
+                    ""type"": ""Button"",
+                    ""id"": ""c899df7f-86a8-41dd-88a5-76a7c000459d"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
                 }
             ],
             ""bindings"": [
@@ -329,6 +338,17 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""action"": ""ExitCar"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""0aabe8c9-52fb-4179-9ad4-df913b9b125c"",
+                    ""path"": ""<Keyboard>/shift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Boost"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -363,6 +383,7 @@ public partial class @Player: IInputActionCollection2, IDisposable
         m_Driving = asset.FindActionMap("Driving", throwIfNotFound: true);
         m_Driving_Drive = m_Driving.FindAction("Drive", throwIfNotFound: true);
         m_Driving_ExitCar = m_Driving.FindAction("ExitCar", throwIfNotFound: true);
+        m_Driving_Boost = m_Driving.FindAction("Boost", throwIfNotFound: true);
     }
 
     ~@Player()
@@ -586,6 +607,7 @@ public partial class @Player: IInputActionCollection2, IDisposable
     private List<IDrivingActions> m_DrivingActionsCallbackInterfaces = new List<IDrivingActions>();
     private readonly InputAction m_Driving_Drive;
     private readonly InputAction m_Driving_ExitCar;
+    private readonly InputAction m_Driving_Boost;
     /// <summary>
     /// Provides access to input actions defined in input action map "Driving".
     /// </summary>
@@ -605,6 +627,10 @@ public partial class @Player: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "Driving/ExitCar".
         /// </summary>
         public InputAction @ExitCar => m_Wrapper.m_Driving_ExitCar;
+        /// <summary>
+        /// Provides access to the underlying input action "Driving/Boost".
+        /// </summary>
+        public InputAction @Boost => m_Wrapper.m_Driving_Boost;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -637,6 +663,9 @@ public partial class @Player: IInputActionCollection2, IDisposable
             @ExitCar.started += instance.OnExitCar;
             @ExitCar.performed += instance.OnExitCar;
             @ExitCar.canceled += instance.OnExitCar;
+            @Boost.started += instance.OnBoost;
+            @Boost.performed += instance.OnBoost;
+            @Boost.canceled += instance.OnBoost;
         }
 
         /// <summary>
@@ -654,6 +683,9 @@ public partial class @Player: IInputActionCollection2, IDisposable
             @ExitCar.started -= instance.OnExitCar;
             @ExitCar.performed -= instance.OnExitCar;
             @ExitCar.canceled -= instance.OnExitCar;
+            @Boost.started -= instance.OnBoost;
+            @Boost.performed -= instance.OnBoost;
+            @Boost.canceled -= instance.OnBoost;
         }
 
         /// <summary>
@@ -764,5 +796,12 @@ public partial class @Player: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnExitCar(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Boost" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnBoost(InputAction.CallbackContext context);
     }
 }

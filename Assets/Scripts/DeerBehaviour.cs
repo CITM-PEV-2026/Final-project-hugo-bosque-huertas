@@ -47,6 +47,7 @@ public class DeerBehaviour : MonoBehaviour
     private readonly RaycastHit[] groundHits = new RaycastHit[16];
     // Guardo los componentes que voy a consultar durante el juego.
     private Animator animator;
+    private ForestAnimal patrol;
     private Rigidbody body;
     private BoxCollider bodyCollider;
     private PlayerMovement playerMovement;
@@ -58,21 +59,24 @@ public class DeerBehaviour : MonoBehaviour
     private float feetOffset;
     private float activityTime;
     private float feedbackUntil;
+    private float rescueReward;
     private float standingAnimationSpeed;
     private Vector3 standingColliderCenter;
     private Vector3 standingColliderSize;
     private Vector3 uprightVisualPosition;
     private Quaternion uprightVisualRotation;
     private Vector3 sidewaysOffset;
-    // walkingOut indica si toca ir al punto de patrulla. wasHelped evita repetir la ayuda.
     private bool walkingOut = true;
+    // Solo se puede recibir ayuda una vez por cada herida.
     private bool wasHelped;
     private int helpedFrame = -1;
 
     private void Awake()
     {
-        // Busco los componentes del ciervo y, si está asignado, el script del jugador.
-        animator = sidewaysVisual != null ? sidewaysVisual.GetComponentInChildren<Animator>() : GetComponent<Animator>();
+        // Los animales de patrulla llevan el Animator en el modelo, debajo del Rigidbody.
+        patrol = GetComponent<ForestAnimal>();
+        Transform model = sidewaysVisual != null ? sidewaysVisual : transform;
+        animator = model.GetComponentInChildren<Animator>();
         if (animator == null)
         {
             Debug.LogError("El animal necesita un Animator para mostrar el rescate.", this);
@@ -81,6 +85,7 @@ public class DeerBehaviour : MonoBehaviour
         }
         body = GetComponent<Rigidbody>();
         bodyCollider = GetComponent<BoxCollider>();
+        rescueReward = helpModifier;
         if (player != null)
             playerMovement = player.GetComponent<PlayerMovement>();
     }
@@ -88,6 +93,10 @@ public class DeerBehaviour : MonoBehaviour
     private void Start()
     {
         viewCamera = Camera.main;
+        // El generador ya ha ajustado la altura y la ruta de cada animal salvaje.
+        if (patrol != null)
+            return;
+
         // Uso la distancia entre el Rigidbody y la base del collider para ajustar la altura al suelo.
         feetOffset = body.position.y - bodyCollider.bounds.min.y;
         homePosition = body.position;
@@ -102,6 +111,34 @@ public class DeerBehaviour : MonoBehaviour
             WaitForHelp();
         else
             SetActivity(Activity.Idle, IdleAnimation, idleSeconds);
+    }
+
+    internal void KnockDown(WorldManager manager, GameObject driver, float pointsLost)
+    {
+        // Si ya está tumbado, no vuelvo a girar el modelo ni a encoger su caja.
+        if (!isActiveAndEnabled || activity == Activity.Injured)
+            return;
+
+        if (patrol != null)
+        {
+            patrol.enabled = false;
+            sidewaysVisual = animator.transform;
+            worldManager = manager;
+            player = driver.transform;
+            playerMovement = driver.GetComponent<PlayerMovement>();
+            injuredTarget = "al animal herido";
+            helpFeedback = "Animal ayudado";
+        }
+
+        // Si lo vuelven a atropellar mientras se levanta, parto de la postura original.
+        if (activity == Activity.Recovering && sidewaysVisual != null)
+            sidewaysVisual.SetLocalPositionAndRotation(uprightVisualPosition, uprightVisualRotation);
+
+        wasHelped = false;
+        feedbackUntil = 0f;
+        // Cerca de cero el golpe puede restar menos de 15. Curarlo no debe dar puntos extra.
+        rescueReward = Mathf.Min(helpModifier, pointsLost);
+        WaitForHelp();
     }
 
     private void WaitForHelp()
@@ -195,7 +232,14 @@ public class DeerBehaviour : MonoBehaviour
                 {
                     if (sidewaysVisual != null)
                         sidewaysVisual.SetLocalPositionAndRotation(uprightVisualPosition, uprightVisualRotation);
-                    SetActivity(Activity.Retreat, WalkAnimation);
+                    // El animal salvaje retoma su paseo y el de carretera vuelve al arcén.
+                    if (patrol != null)
+                    {
+                        activity = Activity.Safe;
+                        patrol.ResumePatrol();
+                    }
+                    else
+                        SetActivity(Activity.Retreat, WalkAnimation);
                 }
                 break;
             case Activity.Retreat:
@@ -344,12 +388,12 @@ public class DeerBehaviour : MonoBehaviour
 
     private void Help()
     {
-        // Marco la ayuda como hecha para que este ciervo no vuelva a dar puntos.
+        // Marco esta herida como atendida para evitar sumar dos veces con la E.
         wasHelped = true;
         helpedFrame = Time.frameCount;
         // El aviso dura 2,5 segundos. Si estaba herido, recupero la animación y la caja de pie.
         feedbackUntil = Time.time + 2.5f;
-        if (startsInjured)
+        if (activity == Activity.Injured)
         {
             animator.speed = standingAnimationSpeed;
             bodyCollider.center = standingColliderCenter;
@@ -360,8 +404,7 @@ public class DeerBehaviour : MonoBehaviour
         {
             SetActivity(Activity.Helped, EatAnimation, 1.5f);
         }
-        // Envío al WorldManager el modificador que está configurado en el Inspector.
-        worldManager.ApplyModifier(helpModifier);
+        worldManager.ApplyModifier(rescueReward);
     }
 
     private void OnGUI()
@@ -383,14 +426,14 @@ public class DeerBehaviour : MonoBehaviour
 
         // Ajusto el tamaño al ancho de la pantalla y mantengo el recuadro dentro de sus bordes.
         float scale = Mathf.Clamp(Screen.width / 1280f, 1f, 2f);
-        float width = (startsInjured ? 240f : 190f) * scale;
+        float width = 240f * scale;
         float height = 32f * scale;
         float left = Mathf.Clamp(viewport.x * Screen.width - width * 0.5f, 0f, Screen.width - width);
         float top = Mathf.Clamp((1f - viewport.y) * Screen.height - height, 0f, Screen.height - height);
         if (promptStyle == null)
             promptStyle = new GUIStyle(GUI.skin.box) { alignment = TextAnchor.MiddleCenter };
         promptStyle.fontSize = Mathf.RoundToInt(17f * scale);
-        string prompt = startsInjured ? $"E · Ayudar {injuredTarget}" : "E · Ayudar al ciervo";
+        string prompt = activity == Activity.Injured ? $"E · Ayudar {injuredTarget}" : "E · Ayudar al ciervo";
         GUI.Box(new Rect(left, top, width, height), showFeedback ? helpFeedback : prompt, promptStyle);
     }
 }

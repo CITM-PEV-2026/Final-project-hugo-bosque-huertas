@@ -35,6 +35,21 @@ public class ForestAnimal : MonoBehaviour
         for (int i = 0; i < groundPoints.Length; i++)
             route[i] = groundPoints[i] - groundPoints[0];
         firstPause = delay;
+
+        // Si queda fuera de cámara sigo su recorrido sin actualizar los huesos del modelo.
+        if (animator != null)
+        {
+            animator.cullingMode = AnimatorCullingMode.CullUpdateTransforms;
+            animator.keepAnimatorStateOnDisable = true;
+        }
+    }
+
+    internal void ResumePatrol()
+    {
+        // El rescate termina en Idle. Sigo desde el mismo punto y en el mismo sentido.
+        currentAnimation = IdleAnimation;
+        pauseRemaining = 0.5f;
+        enabled = true;
     }
 
     private void Start()

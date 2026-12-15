@@ -90,6 +90,12 @@ public class AnimalCollisionPenalty : MonoBehaviour
         float scoreBefore = worldManager.CurrentScore;
         worldManager.ApplyModifier(-PenaltyPoints);
         float pointsLost = scoreBefore - worldManager.CurrentScore;
+
+        // Los animales de carretera ya tienen el rescate. A los salvajes se lo añado al primer golpe.
+        if (!animal.TryGetComponent(out DeerBehaviour rescue))
+            rescue = animal.gameObject.AddComponent<DeerBehaviour>();
+        rescue.KnockDown(worldManager, driver.playerObject, pointsLost);
+
         if (pointsLost > 0f)
         {
             feedback = $"Atropello de un animal · −{pointsLost:0.##} puntos";
