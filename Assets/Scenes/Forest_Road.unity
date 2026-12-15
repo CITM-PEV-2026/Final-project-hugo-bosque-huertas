@@ -10436,63 +10436,85 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -2013074918582805692, guid: 2edcb984110f4064198992c366041265, type: 3}
---- !u!1001 &1845917613
-PrefabInstance:
+--- !u!1 &1845917614
+GameObject:
   m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1845917615}
+  - component: {fileID: 1845917616}
+  m_Layer: 0
+  m_Name: Zombie Spawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1845917615
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1845917614}
   serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 46.22035
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.68439
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 129.01596
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
-      propertyPath: m_Name
-      value: Zombie
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1845917616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1845917614}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d0f0b5b506645218cb6127af95cac16, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieSpawner
+  worldManager: {fileID: 496058620}
+  player: {fileID: 690449073}
+  car: {fileID: 1997147325}
+  preferredTerrain: {fileID: 295239627}
+  terrainTransition: {fileID: 426541840}
+  meshGroundRoots:
+  - {fileID: 79872498}
+  - {fileID: 1845917619}
+  - {fileID: 995563666}
+  waterMeshes:
+  - {fileID: 1845917617}
+  - {fileID: 1845917618}
+  zombiePrefab: {fileID: 1511552864237643001, guid: 87e4de1e66f176a409fa655e468824bd, type: 3}
+  spawnRadius: 40
+  separation: 3
+  walkSpeed: 0.8
+  population: 24
+  walkersCheckedPerFrame: 5
+  spawnAttemptsPerFrame: 3
+  maximumSlope: 32
+--- !u!23 &1845917617 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -1134922231015962958, guid: 2edcb984110f4064198992c366041265, type: 3}
+  m_PrefabInstance: {fileID: 79872497}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &1845917618 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 2195512140971851495, guid: 2edcb984110f4064198992c366041265, type: 3}
+  m_PrefabInstance: {fileID: 79872497}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1845917619 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4367712498246518172, guid: 349f5dbe973304df8b97f4c03c95e327, type: 3}
+  m_PrefabInstance: {fileID: 1183831450}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1857802396
 GameObject:
   m_ObjectHideFlags: 0
@@ -11841,7 +11863,7 @@ SceneRoots:
   - {fileID: 6241449481956343977}
   - {fileID: 1097467980}
   - {fileID: 1118195821}
-  - {fileID: 1845917613}
+  - {fileID: 1845917615}
   - {fileID: 985178498}
   - {fileID: 2024248175}
   - {fileID: 119195114}

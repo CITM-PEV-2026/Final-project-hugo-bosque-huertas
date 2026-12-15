@@ -32,6 +32,7 @@ public class WorldElementChange : MonoBehaviour
     private List<PaintedTree> paintedTrees;
     private TreeInstance[] treeBuffer;
     private int treeBufferStates;
+    internal int TreeLayoutVersion { get; private set; }
 
     private bool started;
     private float? pendingScore;
@@ -325,6 +326,7 @@ public class WorldElementChange : MonoBehaviour
 
             treeBuffer = new TreeInstance[count];
             treeBufferStates = states;
+            TreeLayoutVersion++;
         }
 
         int index = 0;
