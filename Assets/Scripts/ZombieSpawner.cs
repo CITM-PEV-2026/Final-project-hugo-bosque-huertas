@@ -23,6 +23,8 @@ public sealed class ZombieSpawner : MonoBehaviour
     [SerializeField, Range(0f, 60f)] private float maximumSlope = 32f;
 
     private const float SpawnScore = 30f;
+    private const float RunOverReward = 15f;
+    private const float MinimumDrivingSpeed = 0.25f;
     private const float BodyRadius = 0.38f;
     private const float TurnSpeed = 110f;
     private const float LookAhead = 0.8f;
@@ -41,6 +43,9 @@ public sealed class ZombieSpawner : MonoBehaviour
     private readonly Dictionary<Vector2Int, List<int>> treeCells = new();
     private bool waterPrepared;
     private bool spawning;
+    private Rigidbody carBody;
+    private Collider[] carColliders;
+    private readonly Collider[] runOverHits = new Collider[16];
     private Terrain terrain;
     private TerrainData terrainData;
     private TerrainCollider terrainCollider;
@@ -54,6 +59,9 @@ public sealed class ZombieSpawner : MonoBehaviour
 
     private void Awake()
     {
+        if (car != null && car.TryGetComponent(out carBody))
+            carColliders = car.GetComponentsInChildren<Collider>(true);
+
         foreach (Transform root in meshGroundRoots)
         {
             if (root == null)
@@ -96,8 +104,79 @@ public sealed class ZombieSpawner : MonoBehaviour
         spawning = score <= SpawnScore;
     }
 
+    private void ScoreRunOvers()
+    {
+        if (!spawning || walkers.Count == 0 || carBody == null || car == null || !car.IsDriving)
+            return;
+
+        Vector3 velocity = carBody.linearVelocity;
+        float speedSquared = velocity.x * velocity.x + velocity.z * velocity.z;
+        if (speedSquared < MinimumDrivingSpeed * MinimumDrivingSpeed)
+            return;
+
+        Bounds? carBounds = null;
+        int layers = 0;
+        foreach (Collider shape in carColliders)
+        {
+            if (shape == null || !shape.enabled || !shape.gameObject.activeInHierarchy ||
+                shape.isTrigger || shape.attachedRigidbody != carBody)
+                continue;
+
+            Bounds combined = carBounds ?? shape.bounds;
+            combined.Encapsulate(shape.bounds);
+            carBounds = combined;
+            layers |= 1 << shape.gameObject.layer;
+        }
+
+        if (!carBounds.HasValue)
+            return;
+
+        Bounds nearby = carBounds.Value;
+        nearby.Expand(3.5f);
+        int hitCount = 0;
+        foreach (Walker walker in walkers)
+        {
+            Vector3 feet = walker.Root.position;
+            if (walker.ScoredRunOver || !nearby.Contains(feet) || !OverlapsCar(feet, layers))
+                continue;
+
+            walker.ScoredRunOver = true;
+            hitCount++;
+        }
+
+        if (hitCount > 0)
+            worldManager.ApplyModifier(hitCount * RunOverReward);
+    }
+
+    private bool OverlapsCar(Vector3 feet, int layers)
+    {
+        // Los zombis son visuales. Consulto su volumen sin añadirles cuerpos ni triggers.
+        Vector3 lower = feet + Vector3.up * BodyRadius;
+        Vector3 upper = feet + Vector3.up * 1.35f;
+        Collider[] hits = runOverHits;
+        int count = Physics.OverlapCapsuleNonAlloc(lower, upper, BodyRadius, hits, layers,
+            QueryTriggerInteraction.Ignore);
+
+        if (count == hits.Length)
+        {
+            hits = Physics.OverlapCapsule(lower, upper, BodyRadius, layers, QueryTriggerInteraction.Ignore);
+            count = hits.Length;
+        }
+
+        for (int i = 0; i < count; i++)
+        {
+            if (hits[i].attachedRigidbody == carBody)
+                return true;
+        }
+
+        return false;
+    }
+
     private void LateUpdate()
     {
+        // La comprobación de ruta puede reciclar un zombi si el coche ya ocupa su espacio.
+        ScoreRunOvers();
+
         if (!spawning || player == null || zombiePrefab == null || !RefreshTerrain())
         {
             ClearWalkers();
@@ -261,6 +340,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         walker.Heading = heading;
         walker.ClearDistance = 0f;
         walker.GroundBlocked = false;
+        walker.ScoredRunOver = false;
         walker.PreferredTurn = 0f;
         walker.NextWander = Time.time + Random.Range(2f, 6f);
         walker.Root.gameObject.SetActive(true);
@@ -467,6 +547,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         public float ClearDistance;
         public Vector3 CheckedForward;
         public bool GroundBlocked;
+        public bool ScoredRunOver;
 
         public Walker(GameObject instance) => Root = instance.transform;
     }
