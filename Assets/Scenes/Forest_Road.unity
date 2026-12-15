@@ -3009,6 +3009,7 @@ MonoBehaviour:
   normalIntensity: 1
   utopianIntensity: 1.4
   dystopianIntensity: 0.4
+  transitionDuration: 3
 --- !u!4 &400914952
 Transform:
   m_ObjectHideFlags: 0
@@ -3129,6 +3130,7 @@ MonoBehaviour:
   distopico: {fileID: 220976417}
   dystopianThreshold: 40
   utopianThreshold: 60
+  transitionDuration: 3
 --- !u!4 &426541841
 Transform:
   m_ObjectHideFlags: 0
@@ -3531,6 +3533,7 @@ MonoBehaviour:
   blendShader: {fileID: 4800000, guid: 8d8686d45865474297b4cfe5842fc991, type: 3}
   dystopianThreshold: 35
   utopianThreshold: 65
+  transitionDuration: 3
 --- !u!1 &507057653
 GameObject:
   m_ObjectHideFlags: 0
@@ -10433,6 +10436,63 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -2013074918582805692, guid: 2edcb984110f4064198992c366041265, type: 3}
+--- !u!1001 &1845917613
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 46.22035
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.68439
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 129.01596
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
+      propertyPath: m_Name
+      value: Zombie
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9ec75d05a08323d498d37248125fa4f6, type: 3}
 --- !u!1 &1857802396
 GameObject:
   m_ObjectHideFlags: 0
@@ -11781,6 +11841,7 @@ SceneRoots:
   - {fileID: 6241449481956343977}
   - {fileID: 1097467980}
   - {fileID: 1118195821}
+  - {fileID: 1845917613}
   - {fileID: 985178498}
   - {fileID: 2024248175}
   - {fileID: 119195114}
