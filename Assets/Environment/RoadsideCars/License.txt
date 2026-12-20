@@ -1,0 +1,16 @@
+Assets created by Raphael Gonçalves (Rgsdev)
+twitter: @rgs_dev
+instagram: @rgs_dev
+email: rgsdev83@gmail.com
+patreon: https://www.patreon.com/rgsdev
+
+This asset is under CC0 License
+
+Public domain and free to use on any project, even commercial.
+
+Credit is not required.
+
+Source: Free Low Poly Vehicles Pack by RgsDev
+https://opengameart.org/content/free-low-poly-vehicles-pack
+Models adapted for Forest_Road: Sedan, Pickup, SUV, Hatchback and Van.
+Combined meshes, body colors and shared palette for roadside scenery.
