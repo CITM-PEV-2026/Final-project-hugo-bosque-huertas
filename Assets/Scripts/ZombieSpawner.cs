@@ -23,7 +23,7 @@ public sealed class ZombieSpawner : MonoBehaviour
     [SerializeField, Range(0f, 60f)] private float maximumSlope = 32f;
 
     private const float SpawnScore = 30f;
-    private const float RunOverReward = 15f;
+    private const float RunOverReward = 2f;
     private const float MinimumDrivingSpeed = 0.25f;
     private const float BodyRadius = 0.38f;
     private const float TurnSpeed = 110f;

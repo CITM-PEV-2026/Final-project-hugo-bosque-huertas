@@ -73,6 +73,9 @@ public class PlayerMovement : MonoBehaviour
 
     void OnJump(InputAction.CallbackContext context)
     {
+        if (PortadaInicial.BlocksGameplay)
+            return;
+
         if (controller.isGrounded)
         {
             velocidadVertical = Mathf.Sqrt(fuerzaSalto * -2f * gravedad);
@@ -89,11 +92,17 @@ public class PlayerMovement : MonoBehaviour
 
     void OnInteract(InputAction.CallbackContext context)
     {
+        if (PortadaInicial.BlocksGameplay)
+            return;
+
         DeerBehaviour.TryHelpClosest(transform);
     }
 
     void Update()
     {
+        if (PortadaInicial.BlocksGameplay)
+            return;
+
         // El personaje mira exactamente hacia donde apunta la cámara (siempre de espaldas)
         if (camara != null)
         {

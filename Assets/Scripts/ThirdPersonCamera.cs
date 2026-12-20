@@ -34,6 +34,9 @@ public class ThirdPersonCamera : MonoBehaviour
 
     private void LateUpdate()
     {
+        if (PortadaInicial.BlocksGameplay)
+            return;
+
         if (target == null || look == null)
             return;
 

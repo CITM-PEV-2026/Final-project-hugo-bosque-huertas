@@ -66,6 +66,9 @@ public class CarInteraction : MonoBehaviour
 
     private void OnInteract(InputAction.CallbackContext context)
     {
+        if (PortadaInicial.BlocksGameplay)
+            return;
+
         if (!isDriving && playerInRange)
         {
             // Si el ciervo está al alcance, dejo que el jugador use la E para ayudarlo.

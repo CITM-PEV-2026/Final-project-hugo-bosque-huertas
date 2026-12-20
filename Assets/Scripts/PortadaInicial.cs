@@ -1,23 +1,52 @@
-
-using UnityEngine;
 using System.Collections;
+using UnityEngine;
 
 public class PortadaInicial : MonoBehaviour
 {
     public GameObject portada;
     public float durada = 4f;
 
-    void Start()
+    internal static bool BlocksGameplay { get; private set; }
+
+    private float previousTimeScale;
+    private bool showing;
+
+    private void Awake()
     {
-        StartCoroutine(MostrarPortada());
+        if (portada == null)
+            return;
+
+        previousTimeScale = Time.timeScale;
+        showing = true;
+        BlocksGameplay = true;
+        Time.timeScale = 0f;
+        portada.SetActive(true);
     }
 
-    IEnumerator MostrarPortada()
+    private IEnumerator Start()
     {
-        portada.SetActive(true);
+        if (!showing)
+            yield break;
 
-        yield return new WaitForSeconds(durada);
+        yield return new WaitForSecondsRealtime(durada);
+        CloseCover();
+    }
 
-        portada.SetActive(false);
+    private void OnDisable()
+    {
+        StopAllCoroutines();
+        CloseCover();
+    }
+
+    private void CloseCover()
+    {
+        if (!showing)
+            return;
+
+        showing = false;
+        Time.timeScale = previousTimeScale;
+        BlocksGameplay = false;
+        if (portada != null)
+            portada.SetActive(false);
     }
 }
