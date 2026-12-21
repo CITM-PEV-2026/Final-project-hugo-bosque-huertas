@@ -42,7 +42,7 @@ public class PortadaInicial : MonoBehaviour
     {
         if (!showing)
             return;
-
+        //
         showing = false;
         Time.timeScale = previousTimeScale;
         BlocksGameplay = false;
